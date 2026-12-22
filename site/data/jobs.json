@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:10:59.866919+00:00",
+  "generatedAt": "2026-12-22T19:14:05.433440+00:00",
   "jobs": [
     {
       "id": "swissprime-technologies-ag-senior-full-stack-developer-m-w-d-50-100-https-www-arbeitnow-ch-jobs-companies-swissprime-technologies-ag-senior-full-stack-developer-50-100-horgen-29546",
@@ -1736,9 +1736,9 @@
       "id": "canonical-software-engineer-secure-container-images-https-jobicy-com-jobs-150994-software-engineer-secure-container-images",
       "company": "Canonical",
       "title": "Software Engineer - Secure Container Images",
-      "location": "Anywhere",
+      "location": "Home Based APAC (global remote)",
       "country": "International",
-      "experience": "0-7 years",
+      "experience": "0\u20137 years",
       "workMode": "Remote",
       "skills": [
         "Docker",
@@ -1746,18 +1746,20 @@
         "Kubernetes"
       ],
       "description": "With more than 10 billion pulls , Canonical's container images are trusted by developers worldwide to build and run software securely and at scale. That trust rests on our commitment to hardened, production-ready images. We are advancing the state of the art with a new generation of Ubuntu-based container images we call \"rocks\": minimal images engineered for performance and usability and backed by long-term security commitments. As a member of the team, you will own the path from upstream source to published image, turning open source software into tested, signed, and continuously maintained artifacts that developers can deploy with confidence. This is fast-paced, multi-disciplinary software engineering. Because most of the software we package originates from third-party upstreams, you will work across a broad range of container technologies and hundreds of open source projects, often in several programming languages, integrating and maintaining them so they are easy to consume on Ubuntu. Automation is central to the role: you will build the pipelines that package, build, test, and publish images at scale. Your seniority in this role will reflect your software engineering experience and your ability to mentor and guide more junior colleagues. Location: This role is based in the EMEA region This role entails Build and maintain a growing portfolio of high-quality, hardened container images Design and operate automated CI/CD pipelines that build, test, scan, sign, publish, promote, and retire images across environments and architectures Write tooling and tests to assess security compliance and cloud-native compatibility Work closely with the community and partners to share container expertise and keep our portfolio current with new features, patches, and applications Collaborate with our product security, platform, infrastructure, and customer-facing teams Contribute technical input to the team's decision-making Set the standard for quality, defining image standards that span security, compatibility, performance, size, and developer experience Grow our knowledge base and write about the work we do Work in a collaborative, agile, and globally distributed environment Mentor colleagues and contribute to hiring Work from home with global travel of up to 15% for internal and external events What we are looking for in you Proficiency in Bash and Python Experience wor",
-      "applyUrl": "https://jobicy.com/jobs/150994-software-engineer-secure-container-images",
-      "sourceUrl": "https://jobicy.com/jobs/150994-software-engineer-secure-container-images",
-      "applyLinkLabel": "View on Jobicy",
+      "applyUrl": "https://job-boards.greenhouse.io/canonical/jobs/8130859",
+      "sourceUrl": "https://job-boards.greenhouse.io/canonical/jobs/8130859",
+      "applyLinkLabel": "View Canonical opening",
       "postedAt": "2026-12-22T02:36:45+00:00",
       "expiryAt": "2027-01-22T23:59:59+00:00",
-      "source": "Jobicy",
+      "source": "Canonical Careers",
       "sourceJobId": "150994",
       "status": "active",
       "seniority": "Senior",
       "indiaEligibilityStatus": "eligible",
-      "indiaEligibilityLabel": "Remote from India permitted",
-      "indiaEligibilityNote": "The posting explicitly includes India or expressly permits worldwide remote work."
+      "indiaEligibilityLabel": "APAC / globally remote \u2014 India eligible",
+      "indiaEligibilityNote": "Canonical lists Home Based APAC and globally remote. The role requires internal international travel 2\u20134 times yearly and up to 15% travel; entry visas may be needed for company events.",
+      "matchCategory": "Adjacent platform / DevOps engineering",
+      "availabilityNote": "Requires practical Python/Bash, CI/CD and container-image experience; role is adjacent to your main Java stack."
     },
     {
       "id": "northflank-backend-software-engineer-https-jobicy-com-jobs-150975-backend-software-engineer-2",
@@ -1820,7 +1822,7 @@
       "id": "canonical-distributed-systems-testing-software-engineer-python-go-https-jobicy-com-jobs-151013-distributed-systems-testing-software-engineer-python-go",
       "company": "Canonical",
       "title": "Distributed Systems Testing Software Engineer, Python / Go",
-      "location": "Anywhere",
+      "location": "Home Based Americas / EMEA",
       "country": "International",
       "experience": "Not specified",
       "workMode": "Remote",
@@ -1830,18 +1832,19 @@
         "Kubernetes"
       ],
       "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. We are hiring a Software Engineer for Distributed Systems Testing with a passion for building and validating resilient distributed systems. You drive the success of those leveraging Canonical\u2019s Ubuntu and Juju to build multi-cloud deployable applications. We see quality engineering as a first class engineering practice and are looking for people who can bring deep engineering insights and a data driven approach to testing, test automation, reporting and data analytics. The Distributed Systems testing team at Canonical is responsible for the high quality of Canonical\u2019s Cloud solutions based on for example Juju, Terraform, OpenStack, or Kubernetes. Systems are tested and deployed under highly diverse conditions, from bare metal in customer data centers to public clouds such as AWS, GCE, Azure. As a software engineer you will have the opportunity to develop CI pipelines which power Canonical\u2019s cloud integration testing and reporting. You will help test our products on new clouds and advance our AI/ML pipelines for automatic analysis of test results. A successful candidate is interested in tackling these problems, as well as imagining and leading new initiatives within the team and across Canonical. The role entails Creating automated testing approaches and infrastructure for validating reliability, performance, and resilience of cloud orchestration tools and applications Enabling engineering teams across Canonical to develop software with confidence by making distributed system testing tooling available across the company Enhancing continuous integration pipelines for deploying and testing Canonical\u2019s cloud native products such as Kubeflow Deploying, managing, and ",
-      "applyUrl": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
-      "sourceUrl": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
-      "applyLinkLabel": "View on Jobicy",
+      "applyUrl": "https://canonical.com/careers/2969042",
+      "sourceUrl": "https://canonical.com/careers/2969042",
+      "applyLinkLabel": "View Canonical opening",
       "postedAt": "2026-12-22T02:36:07+00:00",
       "expiryAt": "2027-01-22T23:59:59+00:00",
-      "source": "Jobicy",
+      "source": "Canonical Careers",
       "sourceJobId": "151013",
       "status": "active",
       "seniority": "Any",
-      "indiaEligibilityStatus": "eligible",
-      "indiaEligibilityLabel": "Remote from India permitted",
-      "indiaEligibilityNote": "The posting explicitly includes India or expressly permits worldwide remote work."
+      "indiaEligibilityStatus": "restricted",
+      "indiaEligibilityLabel": "Not open to India \u2014 Americas / EMEA only",
+      "indiaEligibilityNote": "Canonical's official listing names Home Based Americas and Home Based EMEA; APAC is not included.",
+      "matchCategory": "QA automation / distributed systems testing"
     },
     {
       "id": "celonis-senior-management-technology-consultant-ai-focus-public-sector-https-www-arbeitnow-com-jobs-companies-celonis-remote-senior-management-technology-consultant-ai-focus-public",
@@ -4998,7 +5001,7 @@
       "id": "supabase-software-engineer-auth-https-jobicy-com-jobs-153449-software-engineer-auth",
       "company": "Supabase",
       "title": "Software Engineer - Auth",
-      "location": "Anywhere",
+      "location": "Remote \u2014 Global",
       "country": "International",
       "experience": "4+ years",
       "workMode": "Remote",
@@ -5010,18 +5013,20 @@
         "Kubernetes"
       ],
       "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the role Auth , written in Go (server) and with client libraries for TypeScript , SSR and for other frameworks and technologies, is one of the most popular products in the Supabase stack. We are seeking someone to help us build new and maintain existing Auth features. What you\u2019ll be responsible for Designing and implementing secure, scalable authentication features in Go and TypeScript. Working across the stack: from server-side protocols to client-side libraries for frameworks like Next.js. Owning the performance, reliability, and scalability of the Auth server across Supabase's infrastructure. Contributing to the evolution of our Auth architecture, including support for OAuth, OIDC, SAML, and other protocols. Planning and executing safe database migrations across a large fleet of Postgres instances. Building and improving observability: metrics, tracing, alerting, and dashboards to keep the system healthy at scale. Writing and reviewing RFCs as part of our product development process. Collaborating with engineers across Supabase to ensure a seamless experience for developers using our tools. Supporting the community and responding to developer feedback on GitHub, Discord, and other channels. You might be a good fit if you (Required) Have 4+ years of professional experience writing and shipping Go in production. (Required) Have 2+ years of professional experience working on an authentication system (implementing protocol support, maintenance at scale). (Required) Have strong relational database experience (Postgres or MySQL); Postgres experience is a bonus. Have strong knowledge of TypeScript in addition to Go (languages used daily). Have strong knowledge of web technology fundamentals (cookies, sessions, JWT, HTTP, browser APIs). Have good knowledge of and deep interest in authentication security (passwords, protocols such as OAuth, OIDC or SAML, cryptography fundamentals such as hash functions, signatures and ciphers). Have experience working with multiple web frameworks like Next.js (or other SSR alternative in the JavaScript space) and traditional web frameworks like Ruby on ",
-      "applyUrl": "https://jobicy.com/jobs/153449-software-engineer-auth",
-      "sourceUrl": "https://jobicy.com/jobs/153449-software-engineer-auth",
-      "applyLinkLabel": "View on Jobicy",
+      "applyUrl": "https://jobs.ashbyhq.com/supabase/e569b7f7-fa8f-4139-86f6-4f52b456882d",
+      "sourceUrl": "https://jobs.ashbyhq.com/supabase/e569b7f7-fa8f-4139-86f6-4f52b456882d",
+      "applyLinkLabel": "View Supabase opening",
       "postedAt": "2026-12-19T02:46:56+00:00",
       "expiryAt": "2027-01-19T23:59:59+00:00",
-      "source": "Jobicy",
+      "source": "Supabase Careers",
       "sourceJobId": "153449",
       "indiaEligibilityStatus": "eligible",
-      "indiaEligibilityLabel": "Remote from India permitted",
-      "indiaEligibilityNote": "The posting explicitly includes India or expressly permits worldwide remote work.",
+      "indiaEligibilityLabel": "Global remote \u2014 India can apply",
+      "indiaEligibilityNote": "Supabase describes its hiring as global and remote. Confirm the employment/payroll arrangement for India directly. Go (4+ years) and authentication-system experience (2+ years) are stated requirements.",
       "status": "active",
-      "seniority": "Any"
+      "seniority": "Any",
+      "matchCategory": "Backend / identity platform (stretch \u2014 Go required)",
+      "availabilityNote": "Stretch role: production Go and authentication-platform experience are required; these are not confirmed in your current profile."
     },
     {
       "id": "wavestone-germany-ag-senior-ai-engineer-genai-engineer-m-w-d-rag-azure-ref-nr-48631-https-www-arbeitnow-ch-jobs-companies-wavestone-germany-ag-senior-ai-engineer-genai-engineer-rag",
@@ -5398,7 +5403,7 @@
       "id": "supabase-ai-platform-engineer-https-jobicy-com-jobs-155385-ai-platform-engineer",
       "company": "Supabase",
       "title": "AI Platform Engineer",
-      "location": "Anywhere",
+      "location": "Remote \u2014 Global",
       "country": "International",
       "experience": "Not specified",
       "workMode": "Remote",
@@ -5408,18 +5413,19 @@
         "MCP"
       ],
       "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We are hiring a AI Platform Engineer to build the execution layer for Supabase's internal AI systems. Supabase is building an AI-native internal operating system: a common way of working across the company where AI carries a meaningful share of the operational load rather than sitting alongside it as an assistant. We are standing up a new central team to build those systems, enable the teams, and embed AI operations throughout the organization. You are the engineer on that team. The execution layer is yours. You will build the platform that actually runs agents: an event-triggered queue, a headless model-agnostic runtime, durable state so work survives a restart, a human review gate, atomic rollback, and full logging of every prompt, tool call and decision so any run can be reconstructed. You will build the evaluation layer that makes any of it trustworthy, because an agent that cannot be measured cannot be trusted with anything beyond reading. And you will build the agents themselves, across everything from executive reporting down to a layer of agents that watch the platform and improve it. This is a governance-heavy environment by design, and that is the interesting part of the problem. Agents are risk-tiered from read-only internal data through to external-facing output, with review depth, evaluation requirements and human approval scaling by tier. Some capabilities are permanently off limits: an agent may read and report, it may carry a human-authored update into a system of record once a human consents, and it may initiate contact within a strict budget, but it may never autonomously write a commitment (an owner, a due date, a status) into a shared work system. Your job is to make that structurally impossible rather than merely forbidden. You will be the only engineer on this platform. You will close open architecture decisions yourself, own the infrastructure end to end, and instrument the system so it reports its own return. What You'll Be Responsible For In this role, you'll: Ship the agent platform to production. An event-triggered queue, a headless model-agnost",
-      "applyUrl": "https://jobicy.com/jobs/155385-ai-platform-engineer",
-      "sourceUrl": "https://jobicy.com/jobs/155385-ai-platform-engineer",
-      "applyLinkLabel": "View on Jobicy",
+      "applyUrl": "https://jobs.ashbyhq.com/supabase/3b5d54ca-741b-45ac-bd3f-31605a0d3541",
+      "sourceUrl": "https://jobs.ashbyhq.com/supabase/3b5d54ca-741b-45ac-bd3f-31605a0d3541",
+      "applyLinkLabel": "View Supabase opening",
       "postedAt": "2026-12-16T02:56:11+00:00",
       "expiryAt": "2027-01-16T23:59:59+00:00",
-      "source": "Jobicy",
+      "source": "Supabase Careers",
       "sourceJobId": "155385",
       "indiaEligibilityStatus": "eligible",
-      "indiaEligibilityLabel": "Remote from India permitted",
-      "indiaEligibilityNote": "The posting explicitly includes India or expressly permits worldwide remote work.",
+      "indiaEligibilityLabel": "Global remote \u2014 India can apply",
+      "indiaEligibilityNote": "Supabase describes its hiring as global and remote. Confirm the employment/payroll arrangement for India directly.",
       "status": "active",
-      "seniority": "Director"
+      "seniority": "Director",
+      "matchCategory": "Adjacent AI / platform engineering"
     },
     {
       "id": "youth4work-249286",
@@ -6043,6 +6049,8 @@
       "LinkedIn public listings/posts (manually verified; 7-day expiry)",
       "Manually verified company/ATS/Wellfound postings",
       "Naukri individual listing links supplied or checked individually",
+      "Canonical Careers",
+      "Supabase Careers",
       "Configured Greenhouse/Lever/Ashby boards"
     ]
   }
