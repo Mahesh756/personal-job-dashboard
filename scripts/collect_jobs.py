@@ -18,7 +18,7 @@ ROLE_RE = re.compile(
     r"ai engineer|generative ai engineer|machine learning engineer|solutions architect|"
     r"technical architect|data engineer)\b", re.I
 )
-EXCLUDE_RE = re.compile(r"\b(intern|internship|graduate|entry.level|sales|marketing|recruiter|"
+EXCLUDE_RE = re.compile(r"\b(intern|internship|graduate|entry.level|junior|trainee|sales|marketing|recruiter|"
                         r"account manager|customer success|product manager|business analyst)\b", re.I)
 PRIMARY = PROFILE.get("primarySkills", [])
 SECONDARY = PROFILE.get("secondarySkills", [])
@@ -160,25 +160,31 @@ def collect_arbeitnow(jobs, errors):
 def collect_jobicy(jobs, errors):
     if not FEEDS.get("jobicy", True): return
     try:
-        url = "https://jobicy.com/api/jobs?count=100&industry=engineering,data-science"
-        for _ in range(2):
-            data = get_json(url)
-            for item in data.get("jobs", []):
-                expiry = item.get("expiryDate") or ""
-                if expiry_is_past(expiry): continue
-                location = item.get("jobGeo") or "Remote / see location eligibility"
-                job = make_job(item.get("companyName"), item.get("jobTitle"), location,
-                    item.get("url"), item.get("jobDescription") or item.get("jobExcerpt"),
-                    item.get("pubDate"), "Jobicy",
-                    tags=(item.get("jobIndustry") or []) + (item.get("jobType") or []),
-                    remote=True, expiry=expiry, source_job_id=item.get("id"))
-                if job:
-                    job["seniority"] = item.get("jobLevel") or "Not specified"
-                    job["applyLinkLabel"] = "View on Jobicy"
-                    jobs.append(job)
-            cursor = data.get("nextCursor")
-            if not cursor: break
-            url = "https://jobicy.com/api/jobs?count=100&industry=engineering,data-science&cursor=" + urllib.parse.quote(str(cursor), safe="")
+        # Query the general remote feed and APAC feed; both are public and unauthenticated.
+        for base_url in (
+            "https://jobicy.com/api/jobs?count=100&industry=engineering,data-science",
+            "https://jobicy.com/api/jobs?count=100&geo=apac&industry=engineering,data-science"
+        ):
+            url = base_url
+            for _ in range(2):
+                data = get_json(url)
+                for item in data.get("jobs", []):
+                    expiry = item.get("expiryDate") or ""
+                    if expiry_is_past(expiry): continue
+                    location = item.get("jobGeo") or "Remote / see location eligibility"
+                    job = make_job(item.get("companyName"), item.get("jobTitle"), location,
+                        item.get("url"), item.get("jobDescription") or item.get("jobExcerpt"),
+                        item.get("pubDate"), "Jobicy",
+                        tags=(item.get("jobIndustry") or []) + (item.get("jobType") or []),
+                        remote=True, expiry=expiry, source_job_id=item.get("id"))
+                    if job:
+                        job["seniority"] = item.get("jobLevel") or "Not specified"
+                        job["applyLinkLabel"] = "View on Jobicy"
+                        jobs.append(job)
+                cursor = data.get("nextCursor")
+                if not cursor: break
+                separator = "&" if "?" in base_url else "?"
+                url = base_url + separator + "cursor=" + urllib.parse.quote(str(cursor), safe="")
     except Exception as exc: errors.append(f"Jobicy: {type(exc).__name__}: {exc}")
 
 def refresh_jobicy_status(jobs, errors):
