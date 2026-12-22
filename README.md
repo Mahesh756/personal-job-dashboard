@@ -10,6 +10,7 @@ A free, static job-search dashboard for a Java Full Stack Engineer with 5+ years
 - Daily public-feed refresh and GitHub Pages deployment using GitHub Actions.
 
 ## Free public job sources
+- Youth4work public India jobs API (no API key or sign-in; links back to Youth4work; rate-limited to 60 requests/minute per IP).
 - Arbeitnow public Job Board API.
 - Jobicy public Jobs API.
 - Remote OK public JSON feed.
