@@ -130,7 +130,7 @@ def make_job(company, title, location, source_url, description, posted, source,
     title_text = clean_html(title)
     if not source_url or not ROLE_RE.search(title_text) or EXCLUDE_RE.search(title_text):
         return None
-    if re.search(r"\b(\.net|c\+\+|c#|sap|servicenow|salesforce|cobol|mainframe|embedded)\b", title_text, re.I) and not re.search(r"\b(java|spring|react|angular|python|aws|generative ai|machine learning)\b", title_text, re.I):
+    if re.search(r"(\.net|c\+\+|c#|\bsap\b|\bservicenow\b|\bsalesforce\b|\bcobol\b|\bmainframe\b|\bembedded\b)", title_text, re.I) and not re.search(r"\b(java|spring|react|angular|python|aws|generative ai|machine learning)\b", title_text, re.I):
         return None
     exp_text = get_experience(desc + " " + title_text)
     if experience_below_profile_floor(exp_text, title_text):
@@ -263,7 +263,7 @@ def collect_youth4work(jobs, errors):
                     title = clean_html(row.get("title", ""))
                     if not ROLE_RE.search(title) or EXCLUDE_RE.search(title):
                         continue
-                    if re.search(r"\b(\.net|c\+\+|c#|sap|servicenow|salesforce|cobol|mainframe|embedded)\b", title, re.I) and not re.search(r"\b(java|spring|react|angular|python|aws|generative ai|machine learning)\b", title, re.I):
+                    if re.search(r"(\.net|c\+\+|c#|\bsap\b|\bservicenow\b|\bsalesforce\b|\bcobol\b|\bmainframe\b|\bembedded\b)", title, re.I) and not re.search(r"\b(java|spring|react|angular|python|aws|generative ai|machine learning)\b", title, re.I):
                         continue
                     raw_skills = row.get("skills") or ""
                     tags = [x.strip() for x in raw_skills.split(",") if x.strip()] if isinstance(raw_skills, str) else raw_skills
