@@ -3,6 +3,8 @@ name: Daily Job Dashboard Refresh
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'site/data/jobs.json'
   schedule:
     - cron: '17 1 * * *'
   workflow_dispatch:
@@ -33,16 +35,34 @@ jobs:
         run: python scripts/collect_jobs.py
       - name: Save refreshed job data
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data/jobs.json
-          if ! git diff --cached --quiet; then
+          set -e
+          DATA_FILE="site/data/jobs.json"
+          TMP_FILE="$(mktemp)"
+          cp "$DATA_FILE" "$TMP_FILE"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp "$TMP_FILE" "$DATA_FILE"
+            git add "$DATA_FILE"
+            if git diff --cached --quiet; then
+              echo "Job data is unchanged."
+              exit 0
+            fi
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "Daily job data refresh"
-            git pull --rebase origin main
-            git push
-          fi
+            if git push origin HEAD:main; then
+              echo "Updated job data pushed."
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; retrying from latest main."
+          done
+          echo "Could not push refreshed data after three attempts." >&2
+          exit 1
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Upload dashboard site
         uses: actions/upload-pages-artifact@v3
         with:
