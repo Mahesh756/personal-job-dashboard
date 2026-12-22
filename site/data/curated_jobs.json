@@ -1,0 +1,88 @@
+{
+  "verifiedAt": "2026-12-23T00:00:00+05:30",
+  "note": "Public LinkedIn listings/posts checked on 23 Dec 2026. These manually verified entries are shown for 7 days only unless refreshed; availability can change.",
+  "jobs": [
+    {
+      "id": "linkedin-job-adroit-java-backend-4502070589",
+      "source": "LinkedIn Jobs",
+      "company": "Adroit India",
+      "title": "Java Back End Engineer",
+      "location": "Hyderabad / Ahmedabad (Hybrid)",
+      "country": "India",
+      "experience": "5–8 years",
+      "workMode": "Hybrid",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "SQL",
+        "Microservices",
+        "Kafka"
+      ],
+      "description": "LinkedIn job listing. The posting states 5–8 years, Hyderabad/Ahmedabad, hybrid work and contract employment. It asks for Core Java, Spring Boot, REST APIs, SQL, Microservices and Kafka.",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/java-back-end-engineer-at-adroit-india-4502070589",
+      "applyUrl": "https://in.linkedin.com/jobs/view/java-back-end-engineer-at-adroit-india-4502070589",
+      "applyLinkLabel": "View LinkedIn job",
+      "displayDate": "Posted 2 days ago · checked 23 Dec 2026",
+      "verifiedAt": "2026-12-23T00:00:00+05:30",
+      "status": "active"
+    },
+    {
+      "id": "linkedin-job-persistent-java-backend-4499953640",
+      "source": "LinkedIn Jobs",
+      "company": "Persistent Systems",
+      "title": "Java Backend Developer",
+      "location": "Pune, Maharashtra",
+      "country": "India",
+      "experience": "5–8 years",
+      "workMode": "Onsite",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "AWS",
+        "Kafka",
+        "REST APIs",
+        "Terraform",
+        "Python",
+        "AI"
+      ],
+      "description": "LinkedIn job listing for a full-time role. The posting explicitly states 5–8 years of professional software engineering experience, with Java, Spring Boot, Microservices, AWS and Kafka. Python and AI-powered application experience are also mentioned.",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/java-backend-developer-at-persistent-systems-4499953640",
+      "applyUrl": "https://in.linkedin.com/jobs/view/java-backend-developer-at-persistent-systems-4499953640",
+      "applyLinkLabel": "View LinkedIn job",
+      "displayDate": "Posted 5 days ago · checked 23 Dec 2026",
+      "verifiedAt": "2026-12-23T00:00:00+05:30",
+      "status": "active"
+    },
+    {
+      "id": "linkedin-post-epam-java-spring-boot-activity-7482538577818443777",
+      "source": "LinkedIn Post",
+      "company": "EPAM India",
+      "title": "Senior Software Engineer – Java, REST API & Spring Boot",
+      "location": "Pune / Hyderabad",
+      "country": "India",
+      "experience": "5–8 years",
+      "workMode": "Not specified",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "Kafka",
+        "PostgreSQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "description": "Recruiter post advertising EPAM India openings. It states 5–8 years (minimum 5+), Pune/Hyderabad, and Java, Spring Boot, REST APIs, Microservices, Kafka, databases and cloud-native tooling. The LinkedIn post is the source link; it mentions contacting the poster for a referral.",
+      "sourceUrl": "https://www.linkedin.com/posts/shuvam-pargal-bbb20b100_senior-software-engineer-java-with-rest-activity-7482538577818443777-aE9f",
+      "applyUrl": "https://www.linkedin.com/posts/shuvam-pargal-bbb20b100_senior-software-engineer-java-with-rest-activity-7482538577818443777-aE9f",
+      "applyLinkLabel": "View LinkedIn post",
+      "displayDate": "Posted 4 days ago · checked 23 Dec 2026",
+      "verifiedAt": "2026-12-23T00:00:00+05:30",
+      "status": "active"
+    }
+  ]
+}
