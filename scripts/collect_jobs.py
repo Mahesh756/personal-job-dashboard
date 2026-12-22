@@ -501,6 +501,55 @@ def main():
         job["indiaEligibilityStatus"] = eligibility_status
         job["indiaEligibilityLabel"] = eligibility_label
         job["indiaEligibilityNote"] = eligibility_note
+
+        company = str(job.get("company", "")).casefold()
+        title = str(job.get("title", "")).casefold()
+        if company == "canonical" and title == "software engineer - secure container images":
+            official = "https://job-boards.greenhouse.io/canonical/jobs/8130859"
+            job.update({
+                "source": "Canonical Careers", "sourceUrl": official, "applyUrl": official,
+                "applyLinkLabel": "View Canonical opening", "experience": "0–7 years",
+                "indiaEligibilityStatus": "eligible",
+                "indiaEligibilityLabel": "APAC / globally remote — India eligible",
+                "indiaEligibilityNote": "Canonical lists Home Based APAC and globally remote. The role requires internal international travel 2–4 times yearly and up to 15% travel; entry visas may be needed for company events.",
+                "location": "Home Based APAC (global remote)", "country": "International", "workMode": "Remote",
+                "matchCategory": "Adjacent platform / DevOps engineering",
+                "availabilityNote": "Requires practical Python/Bash, CI/CD and container-image experience; role is adjacent to your main Java stack."
+            })
+        elif company == "canonical" and title == "distributed systems testing software engineer, python / go":
+            official = "https://canonical.com/careers/2969042"
+            job.update({
+                "source": "Canonical Careers", "sourceUrl": official, "applyUrl": official,
+                "applyLinkLabel": "View Canonical opening",
+                "indiaEligibilityStatus": "restricted",
+                "indiaEligibilityLabel": "Not open to India — Americas / EMEA only",
+                "indiaEligibilityNote": "Canonical's official listing names Home Based Americas and Home Based EMEA; APAC is not included.",
+                "location": "Home Based Americas / EMEA", "country": "International", "workMode": "Remote",
+                "matchCategory": "QA automation / distributed systems testing"
+            })
+        elif company == "supabase" and title == "software engineer - auth":
+            official = "https://jobs.ashbyhq.com/supabase/e569b7f7-fa8f-4139-86f6-4f52b456882d"
+            job.update({
+                "source": "Supabase Careers", "sourceUrl": official, "applyUrl": official,
+                "applyLinkLabel": "View Supabase opening",
+                "indiaEligibilityStatus": "eligible",
+                "indiaEligibilityLabel": "Global remote — India can apply",
+                "indiaEligibilityNote": "Supabase describes its hiring as global and remote. Confirm the employment/payroll arrangement for India directly. Go (4+ years) and authentication-system experience (2+ years) are stated requirements.",
+                "location": "Remote — Global", "country": "International", "workMode": "Remote",
+                "matchCategory": "Backend / identity platform (stretch — Go required)",
+                "availabilityNote": "Stretch role: production Go and authentication-platform experience are required; these are not confirmed in your current profile."
+            })
+        elif company == "supabase" and title == "ai platform engineer":
+            official = "https://jobs.ashbyhq.com/supabase/3b5d54ca-741b-45ac-bd3f-31605a0d3541"
+            job.update({
+                "source": "Supabase Careers", "sourceUrl": official, "applyUrl": official,
+                "applyLinkLabel": "View Supabase opening",
+                "indiaEligibilityStatus": "eligible",
+                "indiaEligibilityLabel": "Global remote — India can apply",
+                "indiaEligibilityNote": "Supabase describes its hiring as global and remote. Confirm the employment/payroll arrangement for India directly.",
+                "location": "Remote — Global", "country": "International", "workMode": "Remote",
+                "matchCategory": "Adjacent AI / platform engineering"
+            })
     unique = {}
     for job in jobs:
         unique[(job["company"].casefold(), job["title"].casefold(), (job.get("sourceUrl") or job["applyUrl"]).casefold())] = job
@@ -513,7 +562,7 @@ def main():
         "configuredEmployerBoards": sum(len(FEEDS.get(key, [])) for key in ("greenhouse", "lever", "ashby")),
         "errors": errors,
         "maxAgeDays": MAX_AGE_DAYS,
-        "sources": ["Youth4work (India)", "Arbeitnow (Europe/UK-focused)", "Jobicy (remote)", "Remote OK (remote)", "LinkedIn public listings/posts (manually verified; 7-day expiry)", "Manually verified company/ATS/Wellfound postings", "Naukri individual listing links supplied or checked individually", "Configured Greenhouse/Lever/Ashby boards"]
+        "sources": ["Youth4work (India)", "Arbeitnow (Europe/UK-focused)", "Jobicy (remote)", "Remote OK (remote)", "LinkedIn public listings/posts (manually verified; 7-day expiry)", "Manually verified company/ATS/Wellfound postings", "Naukri individual listing links supplied or checked individually", "Canonical Careers", "Supabase Careers", "Configured Greenhouse/Lever/Ashby boards"]
     }
     OUTPUT.write_text(json.dumps({"generatedAt": datetime.now(timezone.utc).isoformat(), "jobs": jobs, "sourceSummary": summary}, indent=2), encoding="utf-8")
     print(f"Saved {len(jobs)} relevant jobs from public feeds")
