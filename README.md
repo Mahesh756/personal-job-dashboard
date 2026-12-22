@@ -14,9 +14,10 @@ A free, static job-search dashboard for a Java Full Stack Engineer with 5+ years
 - Arbeitnow public Job Board API.
 - Jobicy public Jobs API.
 - Remote OK public JSON feed.
+- Manually verified LinkedIn job listings and individual recruiter job posts, included with their direct LinkedIn URLs and removed after seven days unless re-verified.
 - Optional public Greenhouse, Lever and Ashby endpoints after verifying each employer's official board identifier.
 
-The feeds do not cover every company. Company career-page links remain available for employers without a verified public feed. This project does not use Naukri or LinkedIn login, cookies, CAPTCHA bypass or restricted APIs.
+The free daily collectors do not currently ingest Naukri listings: no reliable public job-search feed was available for this setup, and automated access to Naukri may be challenged. Naukri remains available as a direct dashboard search shortcut. LinkedIn does not provide a general public API for searching all jobs/posts, and its terms restrict unauthorized automated collection; LinkedIn cards are therefore manually checked public pages/posts, not a continuous LinkedIn feed. They expire after seven days unless re-verified. Each card opens the originating platform URL rather than replacing it with an external application URL.
 
 ## Experience and vacancy status
 The collector extracts numeric experience requirements from job descriptions and does not infer years from labels like "Senior". Expiry is treated as confirmed only when the source exposes expiry/closure data. A missing listing is not automatically described as expired.
