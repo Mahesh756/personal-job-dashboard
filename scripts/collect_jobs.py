@@ -363,14 +363,53 @@ def collect_ashby(jobs, errors):
                 if job: jobs.append(job)
         except Exception as exc: errors.append(f"Ashby {board.get('company')}: {type(exc).__name__}: {exc}")
 
+
+def collect_curated_linkedin_jobs(jobs, errors):
+    """Load hand-verified public LinkedIn listings/posts; expire them after seven days."""
+    path = SITE / "data" / "curated_jobs.json"
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        rows = payload.get("jobs", [])
+    except (FileNotFoundError, json.JSONDecodeError) as exc:
+        errors.append(f"LinkedIn curated file: {type(exc).__name__}: {exc}")
+        return
+
+    cutoff = datetime.now(timezone.utc) - timedelta(days=7)
+    for item in rows:
+        verified = parse_date(item.get("verifiedAt") or payload.get("verifiedAt"))
+        try:
+            verified_dt = datetime.fromisoformat(verified.replace("Z", "+00:00"))
+        except (ValueError, AttributeError):
+            continue
+        if verified_dt < cutoff:
+            continue
+
+        source_url = safe_url(item.get("sourceUrl"))
+        host = urllib.parse.urlparse(source_url).netloc.lower()
+        if host not in ("linkedin.com", "www.linkedin.com", "in.linkedin.com"):
+            continue
+        if not item.get("title") or not item.get("company") or not item.get("experience"):
+            continue
+
+        job = dict(item)
+        job["sourceUrl"] = source_url
+        # Cards always open the originating platform listing/post, never a third-party apply URL.
+        job["applyUrl"] = source_url
+        job["applyLinkLabel"] = "View LinkedIn post" if item.get("source") == "LinkedIn Post" else "View LinkedIn job"
+        job["postedAt"] = parse_date(item.get("postedAt"))
+        job["verifiedAt"] = verified
+        job["status"] = "active"
+        jobs.append(job)
+
 def main():
     jobs, errors = [], []
     collect_arbeitnow(jobs, errors); collect_jobicy(jobs, errors); collect_remoteok(jobs, errors); collect_youth4work(jobs, errors)
     collect_greenhouse(jobs, errors); collect_lever(jobs, errors); collect_ashby(jobs, errors)
+    collect_curated_linkedin_jobs(jobs, errors)
     refresh_jobicy_status(jobs, errors)
     unique = {}
     for job in jobs:
-        unique[(job["company"].casefold(), job["title"].casefold(), job["applyUrl"].casefold())] = job
+        unique[(job["company"].casefold(), job["title"].casefold(), (job.get("sourceUrl") or job["applyUrl"]).casefold())] = job
     jobs = list(unique.values())
     jobs.sort(key=lambda job: job.get("postedAt") or "", reverse=True)
     jobs = jobs[:MAX_JOBS]
@@ -380,7 +419,7 @@ def main():
         "configuredEmployerBoards": sum(len(FEEDS.get(key, [])) for key in ("greenhouse", "lever", "ashby")),
         "errors": errors,
         "maxAgeDays": MAX_AGE_DAYS,
-        "sources": ["Youth4work (India)", "Arbeitnow (Europe/UK-focused)", "Jobicy (remote)", "Remote OK (remote)", "Configured Greenhouse/Lever/Ashby boards"]
+        "sources": ["Youth4work (India)", "Arbeitnow (Europe/UK-focused)", "Jobicy (remote)", "Remote OK (remote)", "LinkedIn public listings/posts (manually verified; 7-day expiry)", "Configured Greenhouse/Lever/Ashby boards"]
     }
     OUTPUT.write_text(json.dumps({"generatedAt": datetime.now(timezone.utc).isoformat(), "jobs": jobs, "sourceSummary": summary}, indent=2), encoding="utf-8")
     print(f"Saved {len(jobs)} relevant jobs from public feeds")
