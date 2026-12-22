@@ -1,6 +1,6 @@
-"""Daily free public job-feed collector for My Job Dashboard."""
+"""Daily collector for free public job feeds; no paid APIs or account logins."""
 import json, re, urllib.parse, urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from html import unescape
 from pathlib import Path
 
@@ -10,11 +10,24 @@ FEEDS = json.loads((ROOT / "feeds.json").read_text(encoding="utf-8"))
 PROFILE = json.loads((ROOT / "profile.json").read_text(encoding="utf-8"))
 OUTPUT = SITE / "data" / "jobs.json"
 
-ROLE_RE = re.compile(r"\b(software|developer|development|engineer|engineering|backend|back-end|front.?end|full.?stack|java|application|platform|cloud|devops|data scientist|machine learning|ai engineer|generative ai|technical lead|solutions architect)\b", re.I)
+# Titles must be recognizably software, backend, full-stack, cloud, DevOps or AI engineering.
+ROLE_RE = re.compile(
+    r"\b(java|spring|backend|back-end|full[\s-]?stack|software engineer|software developer|"
+    r"software development engineer|sde(?:\s*(?:i|ii|iii|1|2|3))?|application developer|"
+    r"platform engineer|cloud engineer|devops engineer|site reliability engineer|"
+    r"ai engineer|generative ai engineer|machine learning engineer|solutions architect|"
+    r"technical architect|data engineer)\b", re.I
+)
+EXCLUDE_RE = re.compile(r"\b(intern|internship|graduate|entry.level|sales|marketing|recruiter|"
+                        r"account manager|customer success|product manager|business analyst)\b", re.I)
+PRIMARY = PROFILE.get("primarySkills", [])
+SECONDARY = PROFILE.get("secondarySkills", [])
+MAX_AGE_DAYS = 60
+MAX_JOBS = 250
 
 def get_json(url):
     req = urllib.request.Request(url, headers={
-        "User-Agent": "PersonalJobDashboard/1.0 (public job feed collector)",
+        "User-Agent": "PersonalJobDashboard/1.0 (personal job search; source attribution retained)",
         "Accept": "application/json"
     })
     with urllib.request.urlopen(req, timeout=30) as response:
@@ -29,12 +42,20 @@ def parse_date(value):
     if value in (None, ""): return ""
     try:
         if isinstance(value, (int, float)) or str(value).isdigit():
-            num = float(value)
-            if num > 10**12: num /= 1000
-            return datetime.fromtimestamp(num, tz=timezone.utc).isoformat()
+            number = float(value)
+            if number > 10**12: number /= 1000
+            return datetime.fromtimestamp(number, tz=timezone.utc).isoformat()
         return datetime.fromisoformat(str(value).replace("Z", "+00:00")).astimezone(timezone.utc).isoformat()
     except (ValueError, TypeError, OverflowError):
         return ""
+
+def date_is_old(value):
+    parsed = parse_date(value)
+    if not parsed: return False
+    try:
+        return datetime.fromisoformat(parsed) < datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
+    except ValueError:
+        return False
 
 def expiry_is_past(value):
     if not value: return False
@@ -55,18 +76,15 @@ def get_experience(description):
     ]
     for pattern in patterns:
         match = re.search(pattern, text)
-        if match: return re.sub(r"\s+", " ", match.group(1))
+        if match:
+            return re.sub(r"\s+", " ", match.group(1))
     return "Not specified"
 
-PRIMARY = PROFILE.get("primarySkills", [])
-SECONDARY = PROFILE.get("secondarySkills", [])
-def match_skills(title, description, tags=None):
+def matched_skills(title, description, tags=None):
     text = f"{title or ''} {description or ''} {' '.join(tags or [])}".lower()
-    found = []
-    for skill in PRIMARY + SECONDARY:
-        if re.search(r"(?<![a-z0-9])" + re.escape(skill.lower()) + r"(?![a-z0-9])", text):
-            found.append(skill)
-    return found
+    primary = [s for s in PRIMARY if re.search(r"(?<![a-z0-9])" + re.escape(s.lower()) + r"(?![a-z0-9])", text)]
+    secondary = [s for s in SECONDARY if re.search(r"(?<![a-z0-9])" + re.escape(s.lower()) + r"(?![a-z0-9])", text)]
+    return primary, secondary
 
 def country_from(location):
     loc = (location or "").lower()
@@ -89,15 +107,25 @@ def make_job(company, title, location, source_url, description, posted, source,
              apply_url=None, tags=None, remote=False, expiry=None, source_job_id=None):
     source_url, apply_url = safe_url(source_url), safe_url(apply_url)
     desc = clean_html(description)
-    skills = match_skills(title, desc, tags)
-    if not source_url or not ROLE_RE.search(f"{title or ''} {desc}") or not skills: return None
+    title_text = clean_html(title)
+    if not source_url or not ROLE_RE.search(title_text) or EXCLUDE_RE.search(title_text):
+        return None
+    primary, secondary = matched_skills(title_text, desc, tags)
+    title_primary, _ = matched_skills(title_text, "", tags)
+    is_ai_title = bool(re.search(r"\b(ai|generative ai|machine learning)\b", title_text, re.I))
+    # Require a clear skill connection; don't include roles with incidental keywords only.
+    if not title_primary and len(primary) < 2 and not (is_ai_title and len(secondary) >= 2):
+        return None
+    if date_is_old(posted):
+        return None
     location = clean_html(location or "Not specified")
     target_url = apply_url or source_url
-    key = f"{company or 'unknown'}-{title or 'role'}-{target_url}"
+    key = f"{company or 'unknown'}-{title_text or 'role'}-{target_url}"
+    skills = primary + [s for s in secondary if s not in primary]
     return {
         "id": re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")[:180],
         "company": clean_html(company) or "Unknown company",
-        "title": clean_html(title) or "Untitled role",
+        "title": title_text or "Untitled role",
         "location": location,
         "country": country_from(location),
         "experience": get_experience(desc),
@@ -132,23 +160,28 @@ def collect_arbeitnow(jobs, errors):
 def collect_jobicy(jobs, errors):
     if not FEEDS.get("jobicy", True): return
     try:
-        data = get_json("https://jobicy.com/api/jobs?count=100&industry=engineering,data-science")
-        for item in data.get("jobs", []):
-            expiry = item.get("expiryDate") or ""
-            if expiry_is_past(expiry): continue
-            location = item.get("jobGeo") or "Remote / see location eligibility"
-            job = make_job(item.get("companyName"), item.get("jobTitle"), location, item.get("url"),
-                item.get("jobDescription") or item.get("jobExcerpt"), item.get("pubDate"), "Jobicy",
-                tags=(item.get("jobIndustry") or []) + (item.get("jobType") or []),
-                remote=True, expiry=expiry, source_job_id=item.get("id"))
-            if job:
-                job["seniority"] = item.get("jobLevel") or "Not specified"
-                job["applyLinkLabel"] = "View on Jobicy"
-                jobs.append(job)
+        url = "https://jobicy.com/api/jobs?count=100&industry=engineering,data-science"
+        for _ in range(2):
+            data = get_json(url)
+            for item in data.get("jobs", []):
+                expiry = item.get("expiryDate") or ""
+                if expiry_is_past(expiry): continue
+                location = item.get("jobGeo") or "Remote / see location eligibility"
+                job = make_job(item.get("companyName"), item.get("jobTitle"), location,
+                    item.get("url"), item.get("jobDescription") or item.get("jobExcerpt"),
+                    item.get("pubDate"), "Jobicy",
+                    tags=(item.get("jobIndustry") or []) + (item.get("jobType") or []),
+                    remote=True, expiry=expiry, source_job_id=item.get("id"))
+                if job:
+                    job["seniority"] = item.get("jobLevel") or "Not specified"
+                    job["applyLinkLabel"] = "View on Jobicy"
+                    jobs.append(job)
+            cursor = data.get("nextCursor")
+            if not cursor: break
+            url = "https://jobicy.com/api/jobs?count=100&industry=engineering,data-science&cursor=" + urllib.parse.quote(str(cursor), safe="")
     except Exception as exc: errors.append(f"Jobicy: {type(exc).__name__}: {exc}")
 
 def refresh_jobicy_status(jobs, errors):
-    """Keep missing-from-current-batch Jobicy jobs only when status API confirms active."""
     try:
         previous = json.loads(OUTPUT.read_text(encoding="utf-8"))
     except (FileNotFoundError, json.JSONDecodeError):
@@ -158,14 +191,15 @@ def refresh_jobicy_status(jobs, errors):
     pending = [j for j in old if j.get("sourceJobId") not in new_ids]
     ids = [j["sourceJobId"] for j in pending]
     for start in range(0, len(ids), 100):
-        chunk = ids[start:start + 100]
         try:
-            query = urllib.parse.urlencode({"ids": ",".join(chunk)})
+            query = urllib.parse.urlencode({"ids": ",".join(ids[start:start + 100])})
             data = get_json("https://jobicy.com/api/jobs/status?" + query)
-            active_ids = {str(row.get("id")) for row in data.get("jobs", []) if row.get("status") == "active"}
-            jobs.extend(j for j in pending if j.get("sourceJobId") in active_ids)
-        except Exception as exc:
-            errors.append(f"Jobicy status check: {type(exc).__name__}: {exc}")
+            states = {str(row.get("id")): row.get("status") for row in data.get("jobs", [])}
+            for job in pending:
+                if states.get(job.get("sourceJobId")) == "active" and not date_is_old(job.get("postedAt")):
+                    jobs.append(job)
+                # Closed, unknown and unavailable records are not displayed as active.
+        except Exception as exc: errors.append(f"Jobicy status check: {type(exc).__name__}: {exc}")
 
 def collect_remoteok(jobs, errors):
     if not FEEDS.get("remoteok", True): return
@@ -186,11 +220,10 @@ def collect_remoteok(jobs, errors):
 def collect_greenhouse(jobs, errors):
     for board in FEEDS.get("greenhouse", []):
         try:
-            data = get_json("https://boards-api.greenhouse.io/v1/boards/" +
-                urllib.parse.quote(board["board"]) + "/jobs?content=true")
+            data = get_json("https://boards-api.greenhouse.io/v1/boards/" + urllib.parse.quote(board["board"]) + "/jobs?content=true")
             for item in data.get("jobs", []):
-                location = (item.get("location") or {}).get("name", "")
-                job = make_job(board["company"], item.get("title"), location, item.get("absolute_url"),
+                loc = (item.get("location") or {}).get("name", "")
+                job = make_job(board["company"], item.get("title"), loc, item.get("absolute_url"),
                     item.get("content"), item.get("updated_at"), "Greenhouse")
                 if job: jobs.append(job)
         except Exception as exc: errors.append(f"Greenhouse {board.get('company')}: {type(exc).__name__}: {exc}")
@@ -202,8 +235,7 @@ def collect_lever(jobs, errors):
             for item in data if isinstance(data, list) else []:
                 desc = (item.get("descriptionPlain") or "") + " " + (item.get("additionalPlain") or "")
                 loc = (item.get("categories") or {}).get("location", "")
-                job = make_job(board["company"], item.get("text"), loc, item.get("hostedUrl"),
-                    desc, item.get("createdAt"), "Lever")
+                job = make_job(board["company"], item.get("text"), loc, item.get("hostedUrl"), desc, item.get("createdAt"), "Lever")
                 if job: jobs.append(job)
         except Exception as exc: errors.append(f"Lever {board.get('company')}: {type(exc).__name__}: {exc}")
 
@@ -220,27 +252,24 @@ def collect_ashby(jobs, errors):
 
 def main():
     jobs, errors = [], []
-    collect_arbeitnow(jobs, errors)
-    collect_jobicy(jobs, errors)
-    collect_remoteok(jobs, errors)
-    collect_greenhouse(jobs, errors)
-    collect_lever(jobs, errors)
-    collect_ashby(jobs, errors)
+    collect_arbeitnow(jobs, errors); collect_jobicy(jobs, errors); collect_remoteok(jobs, errors)
+    collect_greenhouse(jobs, errors); collect_lever(jobs, errors); collect_ashby(jobs, errors)
     refresh_jobicy_status(jobs, errors)
     unique = {}
     for job in jobs:
         unique[(job["company"].casefold(), job["title"].casefold(), job["applyUrl"].casefold())] = job
     jobs = list(unique.values())
-    jobs.sort(key=lambda j: j.get("postedAt") or "", reverse=True)
+    jobs.sort(key=lambda job: job.get("postedAt") or "", reverse=True)
+    jobs = jobs[:MAX_JOBS]
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     summary = {
         "jobCount": len(jobs),
-        "configuredEmployerBoards": sum(len(FEEDS.get(k, [])) for k in ("greenhouse", "lever", "ashby")),
+        "configuredEmployerBoards": sum(len(FEEDS.get(key, [])) for key in ("greenhouse", "lever", "ashby")),
         "errors": errors,
-        "sources": ["Arbeitnow", "Jobicy", "Remote OK", "Configured Greenhouse boards", "Configured Lever boards", "Configured Ashby boards"]
+        "maxAgeDays": MAX_AGE_DAYS,
+        "sources": ["Arbeitnow (Europe/UK-focused)", "Jobicy (remote)", "Remote OK (remote)", "Configured Greenhouse/Lever/Ashby boards"]
     }
-    OUTPUT.write_text(json.dumps({"generatedAt": datetime.now(timezone.utc).isoformat(),
-        "jobs": jobs, "sourceSummary": summary}, indent=2), encoding="utf-8")
+    OUTPUT.write_text(json.dumps({"generatedAt": datetime.now(timezone.utc).isoformat(), "jobs": jobs, "sourceSummary": summary}, indent=2), encoding="utf-8")
     print(f"Saved {len(jobs)} relevant jobs from public feeds")
     for error in errors: print("WARNING: " + error)
 
