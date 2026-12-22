@@ -135,8 +135,10 @@ def india_eligibility(location, description="", remote=False):
 
     location_limited = bool(re.search(
         r"(us only|usa only|united states only|canada only|uk only|eu only|europe only|"
-        r"remote within (?:the )?(?:united states|us|usa|canada|uk|europe)|"
+        r"remote[- ](?:within|in) (?:the )?(?:united states|us|usa|canada|uk|europe|brazil|poland|germany|france|spain)|"
+        r"remote within (?:the )?(?:country|region)|"
         r"must be based in (?:the )?(?:united states|us|usa|canada|uk|europe)|"
+        r"only open to candidates in|only open to applicants in|"
         r"only candidates (?:currently )?(?:located|based) in)",
         text, re.I
     ))
@@ -164,7 +166,7 @@ def india_eligibility(location, description="", remote=False):
     worldwide_remote = bool(
         remote and (
             re.search(r"\b(anywhere|worldwide|world-wide|global remote)\b", loc)
-            or re.search(r"\b(work from anywhere|remote worldwide|worldwide remote|remote globally|work remotely from anywhere)\b", desc)
+            or re.search(r"\b(work remotely from anywhere in the world|remote from anywhere in the world|remote worldwide|worldwide remote|open to candidates in any country)\b", desc)
         )
     )
     if explicit_india_remote or worldwide_remote:
