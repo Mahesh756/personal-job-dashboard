@@ -1,0 +1,8 @@
+{
+  "candidateExperience": "5+ years",
+  "targetTitles": ["Java Backend Developer","Java Full Stack Developer","Full Stack Engineer","Senior Software Engineer","Software Engineer","SDE II","Java + AI Engineer","Generative AI Engineer (Java)","AI Application Engineer","Spring AI Developer","Backend Engineer","Application Developer"],
+  "primarySkills": ["Java","Java 8","Java 17","Spring Boot","Spring AI","Microservices","REST API","React","Angular","TypeScript","JavaScript","Oracle","SQL","MongoDB","AWS","EC2","S3","RDS","Kafka","Docker","Claude","GPT","LLM","Generative AI","AI-assisted software development"],
+  "secondarySkills": ["Python","Artificial Intelligence","Machine Learning","RAG","Databricks","Node.js","Express.js","Kubernetes","Google Cloud","Gemini","Agent Development Kit","MCP","A2A","LangChain4j"],
+  "certifications": ["AWS Certified Solutions Architect – Associate","Certified Partner Specialist: Gemini Enterprise Agent Development","MongoDB Java Developer","Oracle Certified Associate, Java SE 8 Programmer","Parallel and Concurrent Programming with Java","AI Tools Workshop","Python for Data Science","Foundations of Artificial Intelligence","HackerRank Python and Problem Solving"],
+  "matchingRules": {"experienceTextMustComeFromEmployerPosting":true,"doNotConvertSeniorityToYears":true,"keepUnspecifiedExperience":true,"prioritizePrimarySkills":true,"secondarySkillsAreBonus":true}
+}
