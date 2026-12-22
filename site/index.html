@@ -19,6 +19,7 @@
 <div class="section-head"><div><h2 id="heading">Latest opportunities</h2><p id="count">0 active listings · employer experience requirements shown when disclosed</p></div><div class="updated" id="updated">Waiting for first refresh</div></div>
 <div id="notice" class="notice hidden"></div><div id="empty" class="empty"><b>No verified active jobs yet</b>Run the daily GitHub Actions job collector to populate your dashboard.</div><section id="jobs" class="grid"></section>
 <section class="company-panel"><button id="companyToggle" class="company-toggle"><span>▦ Company career pages (<span id="companyCount">0</span>)</span><span id="companyToggleText">Show +</span></button><div id="companies" class="company-grid hidden"></div></section>
+<section class="company-panel"><button id="portalToggle" class="company-toggle"><span>⌕ India job portals (<span>11</span>)</span><span id="portalToggleText">Show +</span></button><div id="portals" class="company-grid hidden"></div></section>
 <div class="footnote"><span>Personal job search · free-tier architecture</span><span>Source links and experience details are retained; no jobs are invented.</span></div>
 </main>
 <script>
@@ -48,6 +49,19 @@ function render(){
   return '<article class="card"><div class="cardtop"><div class="avatar">'+esc((j.company||'?').slice(0,1).toUpperCase())+'</div><button class="save '+(isSaved?'on':'')+'" data-save="'+esc(j.id)+'" aria-label="Save job">'+(isSaved?'★':'☆')+'</button></div><div class="company">'+esc(j.company)+'</div><h3 class="title">'+esc(j.title)+'</h3><div class="loc">⌖ '+esc(j.location||j.country||'Location not specified')+'</div><div class="fit">'+(m.primary.length+m.secondary.length)+' matching profile skills</div><div class="details"><div><small>Experience required</small><b>'+esc(j.experience||'Not specified')+'</b></div><div><small>Work mode</small><b>'+esc(j.workMode||'Not specified')+'</b></div></div><div class="tags">'+(j.skills||[]).slice(0,5).map(s=>'<span>'+esc(s)+'</span>').join('')+'</div><div class="foot"><span class="src">'+esc(j.source||'Careers')+' · '+dateLabel(j.postedAt)+'</span><a class="apply" href="'+esc(j.applyUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(j.applyLinkLabel||'View job')+' ↗</a></div></article>';
  }).join('');
 }
+const INDIA_PORTALS=[
+ {name:'Naukri',url:'https://www.naukri.com/java-developer-jobs-in-india'},
+ {name:'LinkedIn Jobs',url:'https://www.linkedin.com/jobs/search/?keywords=Java%20Full%20Stack%20Developer&location=India'},
+ {name:'Indeed India',url:'https://in.indeed.com/jobs?q=Java+Full+Stack+Developer&l=India'},
+ {name:'Foundit',url:'https://www.foundit.in/search/java-developer-jobs-in-india'},
+ {name:'Instahyre',url:'https://www.instahyre.com/search-jobs/'},
+ {name:'Cutshort',url:'https://cutshort.io/jobs/java-jobs'},
+ {name:'Hirist',url:'https://www.hirist.com/java-jobs.html'},
+ {name:'Shine',url:'https://www.shine.com/job-search/java-developer-jobs-in-india'},
+ {name:'TimesJobs',url:'https://www.timesjobs.com/candidate/job-search.html?searchType=personalizedSearch&from=submit&txtKeywords=java%20developer&txtLocation=India'},
+ {name:'Glassdoor',url:'https://www.glassdoor.co.in/Job/india-java-developer-jobs-SRCH_IL.0,5_IN115_KO6,20.htm'},
+ {name:'National Career Service',url:'https://www.ncs.gov.in/'}
+];
 async function load(){
  try{
   const jr=await fetch('./data/jobs.json',{cache:'no-store'}),cr=await fetch('./companies.json',{cache:'no-store'});
@@ -55,7 +69,7 @@ async function load(){
   const data=await jr.json(),co=cr.ok?await cr.json():{companyWatchlist:[]};
   allJobs=data.jobs||[];
   document.getElementById('updated').textContent=data.generatedAt?'Last refresh: '+new Date(data.generatedAt).toLocaleString():'Waiting for first refresh';
-  const companyList=co.companyWatchlist||[];
+  document.getElementById('portals').innerHTML=INDIA_PORTALS.map(p=>'<a href="'+esc(p.url)+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(p.name)+'</strong><span>Search jobs ↗</span></a>').join('');const companyList=co.companyWatchlist||[];
   document.getElementById('companyCount').textContent=companyList.length;
   document.getElementById('companies').innerHTML=companyList.map(c=>'<a href="'+esc(c.careersUrl)+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(c.name)+'</strong><span>Open careers ↗</span></a>').join('');
   if(data.sourceSummary&&data.sourceSummary.errors&&data.sourceSummary.errors.length){const n=document.getElementById('notice');n.textContent='Some public job sources could not be reached during the last refresh. Listings from successful sources are still shown.';n.classList.remove('hidden')}
@@ -65,6 +79,7 @@ async function load(){
 document.getElementById('jobs').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(!b)return;const id=b.dataset.save;savedIds.has(id)?savedIds.delete(id):savedIds.add(id);localStorage.setItem('savedJobs',JSON.stringify(Array.from(savedIds)));render()});
 ['q','country','mode','sort'].forEach(id=>document.getElementById(id).addEventListener('input',render));
 document.getElementById('savedOnly').addEventListener('click',()=>{savedOnly=!savedOnly;render()});
+document.getElementById('portalToggle').addEventListener('click',()=>{const el=document.getElementById('portals');el.classList.toggle('hidden');document.getElementById('portalToggleText').textContent=el.classList.contains('hidden')?'Show +':'Hide −'});
 document.getElementById('companyToggle').addEventListener('click',()=>{const el=document.getElementById('companies');el.classList.toggle('hidden');document.getElementById('companyToggleText').textContent=el.classList.contains('hidden')?'Show +':'Hide −'});
 load();
 </script>
