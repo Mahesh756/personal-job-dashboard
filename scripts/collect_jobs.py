@@ -23,7 +23,7 @@ ROLE_RE = re.compile(
     r"automation engineer|application support engineer|production support engineer|technical support engineer)\b", re.I
 )
 EXCLUDE_RE = re.compile(r"\b(intern|internship|graduate|entry.level|junior|trainee|fresher|sales|marketing|recruiter|"
-                        r"account manager|customer success|product manager|business analyst)\b", re.I)
+                        r"account manager|customer success|product manager|business analyst|translator|translation|linguistic|annotation)\b", re.I)
 PRIMARY = PROFILE.get("primarySkills", [])
 SECONDARY = PROFILE.get("secondarySkills", [])
 MAX_AGE_DAYS = 60
