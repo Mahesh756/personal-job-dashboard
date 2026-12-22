@@ -491,6 +491,8 @@ def main():
     collect_greenhouse(jobs, errors); collect_lever(jobs, errors); collect_ashby(jobs, errors)
     collect_curated_jobs(jobs, errors)
     refresh_jobicy_status(jobs, errors)
+    # Cached listings are revalidated too, so removed/unrelated titles cannot return via status refresh.
+    jobs = [job for job in jobs if ROLE_RE.search(job.get("title", "")) and not EXCLUDE_RE.search(job.get("title", ""))]
     # Re-evaluate every item, including old Jobicy listings retained after status verification.
     for job in jobs:
         eligibility_status, eligibility_label, eligibility_note = india_eligibility(
