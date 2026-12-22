@@ -1,31 +1,352 @@
 {
   "companyWatchlist": [
-    {"name":"Charles Schwab","careersUrl":"https://www.schwabjobs.com/India","coverage":"India"},
-    {"name":"Eli Lilly","careersUrl":"https://careers.lilly.com/","coverage":"India + international"},
-    {"name":"Goldman Sachs","careersUrl":"https://www.goldmansachs.com/worldwide/india/careers/","coverage":"India + international"},
-    {"name":"Google","careersUrl":"https://www.google.com/about/careers/applications/","coverage":"India + international"},
-    {"name":"Google Operations Center","careersUrl":"https://www.google.com/about/careers/applications/","coverage":"India"},
-    {"name":"Optum","careersUrl":"https://www.unitedhealthgroup.com/careers/in/work.html","coverage":"India + international"},
-    {"name":"Deloitte","careersUrl":"https://www.deloitte.com/global/en/careers.html","coverage":"India + international"},
-    {"name":"JPMorgan Chase","careersUrl":"https://careers.jpmorgan.com/","coverage":"India + international"},
-    {"name":"Wells Fargo","careersUrl":"https://www.wellsfargojobs.com/","coverage":"India + international"},
-    {"name":"Microsoft","careersUrl":"https://jobs.careers.microsoft.com/global/en/search","coverage":"India + international"},
-    {"name":"Amazon","careersUrl":"https://www.amazon.jobs/","coverage":"India + international"},
-    {"name":"Oracle","careersUrl":"https://www.oracle.com/careers/","coverage":"India + international"},
-    {"name":"Adobe","careersUrl":"https://careers.adobe.com/","coverage":"India + international"},
-    {"name":"Walmart Global Tech","careersUrl":"https://careers.walmart.com/","coverage":"India + international"},
-    {"name":"Salesforce","careersUrl":"https://careers.salesforce.com/","coverage":"India + international"},
-    {"name":"ServiceNow","careersUrl":"https://careers.servicenow.com/","coverage":"India + international"},
-    {"name":"Qualcomm","careersUrl":"https://careers.qualcomm.com/","coverage":"India + international"},
-    {"name":"PayPal","careersUrl":"https://careers.pypl.com/","coverage":"India + international"},
-    {"name":"Uber","careersUrl":"https://www.uber.com/us/en/careers/","coverage":"India + international"},
-    {"name":"Accenture","careersUrl":"https://www.accenture.com/in-en/careers","coverage":"India + international"},
-    {"name":"IBM","careersUrl":"https://www.ibm.com/careers","coverage":"India + international"},
-    {"name":"EPAM","careersUrl":"https://www.epam.com/careers","coverage":"India + international"},
-    {"name":"Thoughtworks","careersUrl":"https://www.thoughtworks.com/careers","coverage":"India + international"},
-    {"name":"Infosys","careersUrl":"https://career.infosys.com/","coverage":"India + international"},
-    {"name":"TCS","careersUrl":"https://www.tcs.com/careers","coverage":"India + international"},
-    {"name":"Capgemini","careersUrl":"https://www.capgemini.com/careers/","coverage":"India + international"},
-    {"name":"Cognizant","careersUrl":"https://careers.cognizant.com/","coverage":"India + international"}
+    {
+      "name": "Charles Schwab",
+      "careersUrl": "https://www.schwabjobs.com/India",
+      "coverage": "India",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Eli Lilly",
+      "careersUrl": "https://careers.lilly.com/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Goldman Sachs",
+      "careersUrl": "https://www.goldmansachs.com/worldwide/india/careers/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Google",
+      "careersUrl": "https://www.google.com/about/careers/applications/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Google Operations Center",
+      "careersUrl": "https://www.google.com/about/careers/applications/",
+      "coverage": "India",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Optum",
+      "careersUrl": "https://www.unitedhealthgroup.com/careers/in/work.html",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Deloitte",
+      "careersUrl": "https://www.deloitte.com/global/en/careers.html",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "JPMorgan Chase",
+      "careersUrl": "https://careers.jpmorgan.com/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Wells Fargo",
+      "careersUrl": "https://www.wellsfargojobs.com/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Microsoft",
+      "careersUrl": "https://jobs.careers.microsoft.com/global/en/search",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Amazon",
+      "careersUrl": "https://www.amazon.jobs/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Oracle",
+      "careersUrl": "https://www.oracle.com/careers/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Adobe",
+      "careersUrl": "https://careers.adobe.com/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Walmart Global Tech",
+      "careersUrl": "https://careers.walmart.com/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Salesforce",
+      "careersUrl": "https://careers.salesforce.com/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "ServiceNow",
+      "careersUrl": "https://careers.servicenow.com/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Qualcomm",
+      "careersUrl": "https://careers.qualcomm.com/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "PayPal",
+      "careersUrl": "https://careers.pypl.com/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Uber",
+      "careersUrl": "https://www.uber.com/us/en/careers/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Accenture",
+      "careersUrl": "https://www.accenture.com/in-en/careers",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "IBM",
+      "careersUrl": "https://www.ibm.com/careers",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "EPAM",
+      "careersUrl": "https://www.epam.com/careers",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Thoughtworks",
+      "careersUrl": "https://www.thoughtworks.com/careers",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Infosys",
+      "careersUrl": "https://career.infosys.com/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "TCS",
+      "careersUrl": "https://www.tcs.com/careers",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Capgemini",
+      "careersUrl": "https://www.capgemini.com/careers/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "Cognizant",
+      "careersUrl": "https://careers.cognizant.com/",
+      "coverage": "India + international",
+      "category": "Large employers & GCCs"
+    },
+    {
+      "name": "NexTurn",
+      "careersUrl": "https://www.nexturn.com/careers/",
+      "category": "Mid-sized engineering / services",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Talentica Software",
+      "careersUrl": "https://www.talentica.com/careers/",
+      "category": "Mid-sized product engineering",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Cognologix",
+      "careersUrl": "https://cognologix-talent.freshteam.com/jobs",
+      "category": "Mid-sized product engineering",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "ThinkOwl",
+      "careersUrl": "https://www.thinkowl.com/jobs",
+      "category": "AI product company",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Egnyte",
+      "careersUrl": "https://jobs.jobvite.com/egnyte",
+      "category": "Product company / scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "QuoreTex Technologies",
+      "careersUrl": "https://quore-tex.com/careers",
+      "category": "Small technology company",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "BrowserStack",
+      "careersUrl": "https://www.browserstack.com/careers",
+      "category": "Product scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Postman",
+      "careersUrl": "https://www.postman.com/company/careers/",
+      "category": "Product scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Zoho",
+      "careersUrl": "https://www.zoho.com/careers/",
+      "category": "Product company",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Freshworks",
+      "careersUrl": "https://careers.smartrecruiters.com/Freshworks",
+      "category": "Product scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Chargebee",
+      "careersUrl": "https://jobs.chargebee.com/",
+      "category": "SaaS scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Razorpay",
+      "careersUrl": "https://razorpay.com/jobs",
+      "category": "Fintech scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Darwinbox",
+      "careersUrl": "https://www.darwinbox.com/en-us/careers",
+      "category": "HR technology scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Druva",
+      "careersUrl": "https://www.druva.com/why-druva/explore/careers",
+      "category": "Cloud product company",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Sauce Labs",
+      "careersUrl": "https://saucelabs.com/careers",
+      "category": "Developer tools company",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Relevance Lab",
+      "careersUrl": "https://www.relevancelab.com/careers",
+      "category": "Mid-sized technology services",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Whatfix",
+      "careersUrl": "https://www.whatfix.com/company/careers/",
+      "category": "SaaS scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Hasura",
+      "careersUrl": "https://hasura.io/careers/",
+      "category": "Developer tools startup",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Yellow.ai",
+      "careersUrl": "https://yellow.ai/careers/",
+      "category": "AI startup / scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Amagi",
+      "careersUrl": "https://www.amagi.com/careers",
+      "category": "Media-tech scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "InMobi",
+      "careersUrl": "https://www.inmobi.com/company/careers",
+      "category": "Technology scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Juspay",
+      "careersUrl": "https://juspay.io/careers",
+      "category": "Fintech product company",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Groww",
+      "careersUrl": "https://groww.in/careers",
+      "category": "Fintech scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Meesho",
+      "careersUrl": "https://www.meesho.io/jobs",
+      "category": "Commerce technology scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "CRED",
+      "careersUrl": "https://careers.cred.club/",
+      "category": "Fintech product company",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Cashfree Payments",
+      "careersUrl": "https://www.cashfree.com/careers/",
+      "category": "Fintech scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Keka",
+      "careersUrl": "https://www.keka.com/careers",
+      "category": "HR technology company",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Acko",
+      "careersUrl": "https://www.acko.com/careers/",
+      "category": "Insurtech scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Swiggy",
+      "careersUrl": "https://careers.swiggy.com/",
+      "category": "Consumer technology scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "PhonePe",
+      "careersUrl": "https://www.phonepe.com/careers/",
+      "category": "Fintech product company",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Porter",
+      "careersUrl": "https://porter.in/careers/",
+      "category": "Logistics technology scale-up",
+      "coverage": "Career page shortcut — check the employer site for current openings"
+    }
   ]
 }
