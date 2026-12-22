@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:26:36.903527+00:00",
+  "generatedAt": "2026-12-22T18:27:16.326385+00:00",
   "jobs": [
     {
       "id": "sphere-senior-forward-deployed-ai-engineer-https-www-arbeitnow-com-jobs-companies-sphere-senior-forward-deployed-ai-engineer-munich-49762",
@@ -2146,51 +2146,6 @@
       "status": "active"
     },
     {
-      "id": "youth4work-250526",
-      "company": "Stixis Technologies Pvt Ltd",
-      "title": "Software Engineer III (C++)",
-      "location": "Bangalore",
-      "country": "India",
-      "experience": "Not specified",
-      "workMode": "Not specified",
-      "skills": [
-        "Java",
-        "Python"
-      ],
-      "description": "",
-      "applyUrl": "https://www.cos.youth4work.com/stixis-technologies-pvt-ltd/jobs/250526-software-engineer-iii-c-in-bangalore",
-      "sourceUrl": "https://www.cos.youth4work.com/stixis-technologies-pvt-ltd/jobs/250526-software-engineer-iii-c-in-bangalore",
-      "applyLinkLabel": "View on Youth4work",
-      "postedAt": "2026-12-22T00:00:00+00:00",
-      "expiryAt": "",
-      "source": "Youth4work",
-      "sourceJobId": "250526",
-      "status": "active"
-    },
-    {
-      "id": "youth4work-250522",
-      "company": "Stixis Technologies Pvt Ltd",
-      "title": "Senior Developer (.NET Full Stack)",
-      "location": "Bangalore",
-      "country": "India",
-      "experience": "Not specified",
-      "workMode": "Not specified",
-      "skills": [
-        "JavaScript",
-        "SQL",
-        "Python"
-      ],
-      "description": "",
-      "applyUrl": "https://www.cos.youth4work.com/stixis-technologies-pvt-ltd/jobs/250522-senior-developer-net-full-stack-in-bangalore",
-      "sourceUrl": "https://www.cos.youth4work.com/stixis-technologies-pvt-ltd/jobs/250522-senior-developer-net-full-stack-in-bangalore",
-      "applyLinkLabel": "View on Youth4work",
-      "postedAt": "2026-12-22T00:00:00+00:00",
-      "expiryAt": "",
-      "source": "Youth4work",
-      "sourceJobId": "250522",
-      "status": "active"
-    },
-    {
       "id": "youth4work-250508",
       "company": "Voxvalley Technologies Pvt Ltd",
       "title": "Full Stack Manager",
@@ -2257,28 +2212,6 @@
       "status": "active"
     },
     {
-      "id": "youth4work-250465",
-      "company": "MAVEN TECHNOSOFT Pvt Ltd",
-      "title": "Full Stack .NET Developer (3-4 years)",
-      "location": "Noida",
-      "country": "India",
-      "experience": "3 - 4 years",
-      "workMode": "Not specified",
-      "skills": [
-        "JavaScript",
-        "SQL"
-      ],
-      "description": "",
-      "applyUrl": "https://www.cos.youth4work.com/maven-technosoft-pvt-ltd/jobs/250465-full-stack-net-developer-3-4-years-in-noida",
-      "sourceUrl": "https://www.cos.youth4work.com/maven-technosoft-pvt-ltd/jobs/250465-full-stack-net-developer-3-4-years-in-noida",
-      "applyLinkLabel": "View on Youth4work",
-      "postedAt": "2026-12-22T00:00:00+00:00",
-      "expiryAt": "",
-      "source": "Youth4work",
-      "sourceJobId": "250465",
-      "status": "active"
-    },
-    {
       "id": "youth4work-250351",
       "company": "CODILAR",
       "title": "AEM Forms - Backend Developer (5+Years)",
@@ -2318,27 +2251,6 @@
       "expiryAt": "",
       "source": "Youth4work",
       "sourceJobId": "250348",
-      "status": "active"
-    },
-    {
-      "id": "youth4work-250523",
-      "company": "Stixis Technologies Pvt Ltd",
-      "title": "Technical Lead (.NET Full Stack)",
-      "location": "Bangalore",
-      "country": "India",
-      "experience": "Not specified",
-      "workMode": "Not specified",
-      "skills": [
-        "SQL"
-      ],
-      "description": "",
-      "applyUrl": "https://www.cos.youth4work.com/stixis-technologies-pvt-ltd/jobs/250523-technical-lead-net-full-stack-in-bangalore",
-      "sourceUrl": "https://www.cos.youth4work.com/stixis-technologies-pvt-ltd/jobs/250523-technical-lead-net-full-stack-in-bangalore",
-      "applyLinkLabel": "View on Youth4work",
-      "postedAt": "2026-12-22T00:00:00+00:00",
-      "expiryAt": "",
-      "source": "Youth4work",
-      "sourceJobId": "250523",
       "status": "active"
     },
     {
@@ -5642,7 +5554,7 @@
     }
   ],
   "sourceSummary": {
-    "jobCount": 229,
+    "jobCount": 225,
     "configuredEmployerBoards": 0,
     "errors": [],
     "maxAgeDays": 60,
