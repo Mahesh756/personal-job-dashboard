@@ -13,17 +13,21 @@ OUTPUT = SITE / "data" / "jobs.json"
 # Titles must be recognizably software, backend, full-stack, cloud, DevOps or AI engineering.
 ROLE_RE = re.compile(
     r"\b(java|spring|backend|back-end|full[\s-]?stack|software engineer|software developer|"
-    r"software development engineer|sde(?:\s*(?:i|ii|iii|1|2|3))?|application developer|"
+    r"software development engineer|sde(?:\s*(?:i|ii|iii|1|2|3))?|application developer|application engineer|"
     r"platform engineer|cloud engineer|devops engineer|site reliability engineer|"
-    r"ai engineer|generative ai engineer|machine learning engineer|solutions architect|"
-    r"technical architect|data engineer)\b", re.I
+    r"ai engineer|generative ai engineer|machine learning engineer|solutions architect|solution architect|"
+    r"solutions engineer|solution engineer|technical architect|data engineer|data platform engineer|"
+    r"technical consultant|technology consultant|application consultant|implementation consultant|"
+    r"implementation engineer|integration consultant|integration engineer|cloud consultant|"
+    r"qa automation engineer|test automation engineer|quality assurance engineer|qa engineer|sdet|"
+    r"automation engineer|application support engineer|production support engineer|technical support engineer)\b", re.I
 )
 EXCLUDE_RE = re.compile(r"\b(intern|internship|graduate|entry.level|junior|trainee|fresher|sales|marketing|recruiter|"
                         r"account manager|customer success|product manager|business analyst)\b", re.I)
 PRIMARY = PROFILE.get("primarySkills", [])
 SECONDARY = PROFILE.get("secondarySkills", [])
 MAX_AGE_DAYS = 60
-MAX_JOBS = 250
+MAX_JOBS = 400
 
 def get_json(url):
     req = urllib.request.Request(url, headers={
@@ -119,6 +123,55 @@ def work_mode(location, description="", remote=False):
     if location and location.lower() != "not specified": return "Onsite"
     return "Not specified"
 
+
+def india_eligibility(location, description="", remote=False):
+    """Classify work eligibility from India only when the posting supports that conclusion."""
+    loc = clean_html(location or "").lower()
+    text = (loc + " " + clean_html(description or "")).lower()
+
+    if country_from(location) == "India":
+        return ("eligible", "India-based role", "The advertised work location is in India; foreign work authorization is not needed.")
+
+    positive_sponsorship = re.search(
+        r"(visa sponsorship (?:is )?(?:available|provided)|will sponsor (?:a )?visa|"
+        r"work permit sponsorship (?:is )?(?:available|provided)|sponsorship provided)",
+        text, re.I
+    )
+    negative_sponsorship = re.search(
+        r"(no visa sponsorship|visa sponsorship (?:is )?not available|cannot sponsor|"
+        r"does not sponsor|without sponsorship|must already have (?:valid )?work authorization)",
+        text, re.I
+    )
+    if positive_sponsorship and not negative_sponsorship:
+        return ("visa_sponsorship", "Visa sponsorship stated", "The posting explicitly mentions visa or work-permit sponsorship; confirm eligibility with the employer.")
+    if negative_sponsorship:
+        return ("restricted", "No visa sponsorship stated", "The posting says sponsorship is unavailable or requires existing work authorization.")
+
+    explicit_india_remote = bool(
+        re.search(r"\bindia\b", loc)
+        and (remote or re.search(r"\b(remote|work from anywhere|distributed)\b", text))
+    )
+    worldwide_remote = bool(
+        remote and re.search(r"\b(worldwide|anywhere|work from anywhere|remote globally)\b", loc + " " + text)
+    )
+    if explicit_india_remote or worldwide_remote:
+        return ("eligible", "Remote from India permitted", "The posting explicitly includes India or permits worldwide remote work.")
+
+    location_limited = bool(re.search(
+        r"(us only|usa only|united states only|canada only|uk only|eu only|europe only|"
+        r"remote within (?:the )?(?:united states|us|usa|canada|uk|europe)|"
+        r"must be based in (?:the )?(?:united states|us|usa|canada|uk|europe)|"
+        r"only candidates (?:currently )?(?:located|based) in)",
+        text, re.I
+    ))
+    if location_limited:
+        return ("restricted", "Location restricted", "The posting restricts applicants to a specified country or region that does not include India.")
+
+    if remote:
+        return ("unknown", "Remote — India eligibility unclear", "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.")
+    return ("unknown", "International — work authorization unclear", "The posting does not confirm India eligibility or visa sponsorship.")
+
+
 def safe_url(value):
     parsed = urllib.parse.urlparse(str(value or ""))
     return str(value) if parsed.scheme in ("http", "https") and parsed.netloc else ""
@@ -139,7 +192,14 @@ def make_job(company, title, location, source_url, description, posted, source,
     title_primary, _ = matched_skills(title_text, "", tags)
     is_ai_title = bool(re.search(r"\b(ai|generative ai|machine learning)\b", title_text, re.I))
     # Require a clear skill connection; don't include roles with incidental keywords only.
-    if not title_primary and len(primary) < 2 and not (is_ai_title and len(secondary) >= 2):
+    related_family = bool(re.search(
+        r"\b(consultant|implementation|integration|solutions? engineer|cloud consultant|"
+        r"qa|sdet|test automation|automation engineer|application support|production support|technical support)\b",
+        title_text, re.I
+    ))
+    if (not title_primary and len(primary) < 2
+            and not (is_ai_title and len(secondary) >= 2)
+            and not (related_family and len(primary + secondary) >= 2)):
         return None
     if date_is_old(posted):
         return None
@@ -147,6 +207,7 @@ def make_job(company, title, location, source_url, description, posted, source,
     target_url = apply_url or source_url
     key = f"{company or 'unknown'}-{title_text or 'role'}-{target_url}"
     skills = primary + [s for s in secondary if s not in primary]
+    eligibility_status, eligibility_label, eligibility_note = india_eligibility(location, desc, remote)
     return {
         "id": re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")[:180],
         "company": clean_html(company) or "Unknown company",
@@ -164,6 +225,9 @@ def make_job(company, title, location, source_url, description, posted, source,
         "expiryAt": expiry or "",
         "source": source,
         "sourceJobId": str(source_job_id) if source_job_id else "",
+        "indiaEligibilityStatus": eligibility_status,
+        "indiaEligibilityLabel": eligibility_label,
+        "indiaEligibilityNote": eligibility_note,
         "status": "active"
     }
 
@@ -364,14 +428,15 @@ def collect_ashby(jobs, errors):
         except Exception as exc: errors.append(f"Ashby {board.get('company')}: {type(exc).__name__}: {exc}")
 
 
-def collect_curated_linkedin_jobs(jobs, errors):
-    """Load hand-verified public LinkedIn listings/posts; expire them after seven days."""
+
+def collect_curated_jobs(jobs, errors):
+    """Load manually verified or user-supplied direct source links; expire after seven days."""
     path = SITE / "data" / "curated_jobs.json"
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
         rows = payload.get("jobs", [])
     except (FileNotFoundError, json.JSONDecodeError) as exc:
-        errors.append(f"LinkedIn curated file: {type(exc).__name__}: {exc}")
+        errors.append(f"Curated jobs file: {type(exc).__name__}: {exc}")
         return
 
     cutoff = datetime.now(timezone.utc) - timedelta(days=7)
@@ -386,26 +451,41 @@ def collect_curated_linkedin_jobs(jobs, errors):
 
         source_url = safe_url(item.get("sourceUrl"))
         host = urllib.parse.urlparse(source_url).netloc.lower()
-        if host not in ("linkedin.com", "www.linkedin.com", "in.linkedin.com"):
-            continue
-        if not item.get("title") or not item.get("company") or not item.get("experience"):
+        if not source_url or not host or not item.get("title") or not item.get("company"):
             continue
 
         job = dict(item)
+        job["experience"] = job.get("experience") or "Not specified"
         job["sourceUrl"] = source_url
-        # Cards always open the originating platform listing/post, never a third-party apply URL.
         job["applyUrl"] = source_url
-        job["applyLinkLabel"] = "View LinkedIn post" if item.get("source") == "LinkedIn Post" else "View LinkedIn job"
         job["postedAt"] = parse_date(item.get("postedAt"))
         job["verifiedAt"] = verified
-        job["status"] = "active"
+        job["status"] = item.get("status", "active")
+        if not job.get("indiaEligibilityStatus"):
+            status, label, note = india_eligibility(
+                job.get("location"), job.get("description", ""), job.get("workMode") == "Remote"
+            )
+            job["indiaEligibilityStatus"] = status
+            job["indiaEligibilityLabel"] = label
+            job["indiaEligibilityNote"] = note
+        job.setdefault("indiaEligibilityLabel", "Eligibility not verified")
+        job.setdefault("indiaEligibilityNote", "Check the source posting for work location and authorization rules.")
+        job.setdefault("availabilityNote", "")
+        if job.get("source") == "LinkedIn Post":
+            job["applyLinkLabel"] = "View LinkedIn post"
+        elif job.get("source") == "LinkedIn Jobs":
+            job["applyLinkLabel"] = "View LinkedIn job"
+        elif job.get("source") == "Naukri":
+            job["applyLinkLabel"] = "Open Naukri vacancy"
+        else:
+            job["applyLinkLabel"] = "View on " + str(job.get("source") or host)
         jobs.append(job)
 
 def main():
     jobs, errors = [], []
     collect_arbeitnow(jobs, errors); collect_jobicy(jobs, errors); collect_remoteok(jobs, errors); collect_youth4work(jobs, errors)
     collect_greenhouse(jobs, errors); collect_lever(jobs, errors); collect_ashby(jobs, errors)
-    collect_curated_linkedin_jobs(jobs, errors)
+    collect_curated_jobs(jobs, errors)
     refresh_jobicy_status(jobs, errors)
     unique = {}
     for job in jobs:
@@ -419,7 +499,7 @@ def main():
         "configuredEmployerBoards": sum(len(FEEDS.get(key, [])) for key in ("greenhouse", "lever", "ashby")),
         "errors": errors,
         "maxAgeDays": MAX_AGE_DAYS,
-        "sources": ["Youth4work (India)", "Arbeitnow (Europe/UK-focused)", "Jobicy (remote)", "Remote OK (remote)", "LinkedIn public listings/posts (manually verified; 7-day expiry)", "Configured Greenhouse/Lever/Ashby boards"]
+        "sources": ["Youth4work (India)", "Arbeitnow (Europe/UK-focused)", "Jobicy (remote)", "Remote OK (remote)", "LinkedIn public listings/posts (manually verified; 7-day expiry)", "Manually verified company/ATS/Wellfound postings", "Naukri individual listing links supplied or checked individually", "Configured Greenhouse/Lever/Ashby boards"]
     }
     OUTPUT.write_text(json.dumps({"generatedAt": datetime.now(timezone.utc).isoformat(), "jobs": jobs, "sourceSummary": summary}, indent=2), encoding="utf-8")
     print(f"Saved {len(jobs)} relevant jobs from public feeds")
