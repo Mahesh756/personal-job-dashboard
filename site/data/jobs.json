@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:07:54.175581+00:00",
+  "generatedAt": "2026-12-22T19:08:22.842543+00:00",
   "jobs": [
     {
       "id": "swissprime-technologies-ag-senior-full-stack-developer-m-w-d-50-100-https-www-arbeitnow-ch-jobs-companies-swissprime-technologies-ag-senior-full-stack-developer-50-100-horgen-29546",
@@ -5482,9 +5482,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163370",
-      "indiaEligibilityStatus": "eligible",
-      "indiaEligibilityLabel": "Remote from India permitted",
-      "indiaEligibilityNote": "The posting explicitly includes India or expressly permits worldwide remote work.",
+      "indiaEligibilityStatus": "restricted",
+      "indiaEligibilityLabel": "Location / work authorization restricted",
+      "indiaEligibilityNote": "The posting restricts the location or requires existing work authorization; it does not confirm an India-based option.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -5887,9 +5887,9 @@
       "expiryAt": "2027-01-18T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170027",
-      "indiaEligibilityStatus": "eligible",
-      "indiaEligibilityLabel": "Remote from India permitted",
-      "indiaEligibilityNote": "The posting explicitly includes India or expressly permits worldwide remote work.",
+      "indiaEligibilityStatus": "restricted",
+      "indiaEligibilityLabel": "Location / work authorization restricted",
+      "indiaEligibilityNote": "The posting restricts the location or requires existing work authorization; it does not confirm an India-based option.",
       "status": "active",
       "seniority": "Senior"
     },
