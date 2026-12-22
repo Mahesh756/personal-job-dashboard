@@ -207,6 +207,82 @@ def refresh_jobicy_status(jobs, errors):
                 # Closed, unknown and unavailable records are not displayed as active.
         except Exception as exc: errors.append(f"Jobicy status check: {type(exc).__name__}: {exc}")
 
+def collect_youth4work(jobs, errors):
+    """India-only public job API; no account or API key required."""
+    if not FEEDS.get("youth4work", True):
+        return
+    queries = [
+        "Java", "Spring Boot", "Full Stack", "Backend Developer",
+        "Software Engineer", "AI Engineer", "React Developer",
+        "Angular Developer", "Microservices"
+    ]
+    endpoint = "https://mcp.youth4work.com/api/v1/public/tools/search_jobs"
+    seen = set()
+    for keyword in queries:
+        for page in (1, 2):
+            try:
+                body = json.dumps({"query": keyword, "type": "full-time", "page": page}).encode("utf-8")
+                request = urllib.request.Request(endpoint, data=body, headers={
+                    "User-Agent": "PersonalJobDashboard/1.0 (personal job search; Youth4work public API)",
+                    "Content-Type": "application/json",
+                    "Accept": "application/json"
+                }, method="POST")
+                with urllib.request.urlopen(request, timeout=25) as response:
+                    payload = json.loads(response.read().decode("utf-8"))
+                rows = payload.get("results", [])
+                for row in rows:
+                    job_id = str(row.get("id", ""))
+                    if not job_id or job_id in seen:
+                        continue
+                    seen.add(job_id)
+                    title = clean_html(row.get("title", ""))
+                    if not ROLE_RE.search(title) or EXCLUDE_RE.search(title):
+                        continue
+                    raw_skills = row.get("skills") or ""
+                    tags = [x.strip() for x in raw_skills.split(",") if x.strip()] if isinstance(raw_skills, str) else raw_skills
+                    primary, secondary = matched_skills(title, "", tags)
+                    title_primary, _ = matched_skills(title, "", [])
+                    is_ai_title = bool(re.search(r"\b(ai|generative ai|machine learning)\b", title, re.I))
+                    if not title_primary and not primary and not (is_ai_title and len(secondary) >= 2):
+                        continue
+                    location = clean_html(row.get("city") or "India")
+                    exp = clean_html(str(row.get("experienceYears") or ""))
+                    if exp and not re.search(r"\b(year|yr|experience|fresher|month)\b", exp, re.I):
+                        exp = exp.strip() + " years"
+                    if not exp:
+                        exp = "Not specified"
+                    job_url = safe_url(row.get("url"))
+                    if not job_url:
+                        continue
+                    posted = parse_date(row.get("posted"))
+                    job_type = str(row.get("type") or "").lower()
+                    remote = job_type == "work-from-home" or "remote" in location.lower()
+                    skills = primary + [s for s in secondary if s not in primary]
+                    jobs.append({
+                        "id": "youth4work-" + job_id,
+                        "company": clean_html(row.get("company") or "Not specified"),
+                        "title": title,
+                        "location": location,
+                        "country": "India",
+                        "experience": exp,
+                        "workMode": "Remote" if remote else "Not specified",
+                        "skills": skills[:10] or tags[:8],
+                        "description": clean_html(row.get("summary") or row.get("description") or ""),
+                        "applyUrl": job_url,
+                        "sourceUrl": job_url,
+                        "applyLinkLabel": "View on Youth4work",
+                        "postedAt": posted,
+                        "expiryAt": "",
+                        "source": "Youth4work",
+                        "sourceJobId": job_id,
+                        "status": "active"
+                    })
+                if not payload.get("hasMore", False):
+                    break
+            except Exception as exc:
+                errors.append(f"Youth4work {keyword} page {page}: {type(exc).__name__}: {exc}")
+                break
+
 def collect_remoteok(jobs, errors):
     if not FEEDS.get("remoteok", True): return
     try:
@@ -258,7 +334,7 @@ def collect_ashby(jobs, errors):
 
 def main():
     jobs, errors = [], []
-    collect_arbeitnow(jobs, errors); collect_jobicy(jobs, errors); collect_remoteok(jobs, errors)
+    collect_arbeitnow(jobs, errors); collect_jobicy(jobs, errors); collect_remoteok(jobs, errors); collect_youth4work(jobs, errors)
     collect_greenhouse(jobs, errors); collect_lever(jobs, errors); collect_ashby(jobs, errors)
     refresh_jobicy_status(jobs, errors)
     unique = {}
@@ -273,7 +349,7 @@ def main():
         "configuredEmployerBoards": sum(len(FEEDS.get(key, [])) for key in ("greenhouse", "lever", "ashby")),
         "errors": errors,
         "maxAgeDays": MAX_AGE_DAYS,
-        "sources": ["Arbeitnow (Europe/UK-focused)", "Jobicy (remote)", "Remote OK (remote)", "Configured Greenhouse/Lever/Ashby boards"]
+        "sources": ["Youth4work (India)", "Arbeitnow (Europe/UK-focused)", "Jobicy (remote)", "Remote OK (remote)", "Configured Greenhouse/Lever/Ashby boards"]
     }
     OUTPUT.write_text(json.dumps({"generatedAt": datetime.now(timezone.utc).isoformat(), "jobs": jobs, "sourceSummary": summary}, indent=2), encoding="utf-8")
     print(f"Saved {len(jobs)} relevant jobs from public feeds")
