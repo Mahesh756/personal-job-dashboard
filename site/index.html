@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f7fb">
+<title>My Job Dashboard</title>
+<style>
+:root{font-family:Inter,Segoe UI,Arial,sans-serif;color:#182234;background:#f5f7fb}*{box-sizing:border-box}body{margin:0}.topbar{height:70px;background:#fff;border-bottom:1px solid #e7ebf1;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100vw - 1440px)/2))}.brand{display:flex;align-items:center;gap:11px}.mark{width:37px;height:37px;border-radius:11px;background:#294878;color:#fff;display:grid;place-items:center;font-weight:800;font-size:20px}.brand strong{display:block;font-size:15px}.brand small{display:block;color:#7b8798;font-size:11px;margin-top:3px}.refresh{font-size:12px;color:#47765f}.refresh:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#27a36b;margin-right:7px}.wrap{max-width:1440px;padding:32px 24px;margin:auto}.hero{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:24px;gap:15px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:1.5px;color:#6c83a5;margin:0 0 8px}.hero h1{font-size:31px;letter-spacing:-.8px;margin:0}.sub{color:#738196;font-size:13px;margin:8px 0 0}.profile{font-size:12px;font-weight:700;border:1px solid #dfe6ef;border-radius:30px;padding:10px 14px;background:white;white-space:nowrap}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:19px}.stat{background:white;border:1px solid #e6ebf1;border-radius:12px;padding:14px 16px}.stat span{font-size:11px;color:#7b8798}.stat b{display:block;font-size:25px;margin-top:5px}.toolbar{display:flex;gap:9px;background:white;border:1px solid #e6ebf1;border-radius:12px;padding:11px;margin-bottom:25px;flex-wrap:wrap}.search{flex:1;min-width:210px;display:flex;align-items:center;padding:0 11px;gap:8px;border:1px solid #e2e8f0;border-radius:8px;color:#8894a6}.search input{border:0;outline:0;width:100%;height:39px;font-size:13px}.toolbar select,.toolbar button{height:40px;border:1px solid #e2e8f0;border-radius:8px;background:#fff;padding:0 11px;color:#4e5e75;font-size:12px}.toolbar button{cursor:pointer}.toolbar button.active{background:#edf3ff;border-color:#cbd8ed;color:#244a81}.section-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:14px;gap:12px}.section-head h2{font-size:18px;margin:0}.section-head p{font-size:11px;color:#8792a2;margin:5px 0 0}.updated{font-size:11px;color:#8490a0}.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px}.card{background:#fff;border:1px solid #e5eaf1;border-radius:12px;padding:14px;min-width:0;min-height:270px;display:flex;flex-direction:column;transition:.15s}.card:hover{transform:translateY(-2px);border-color:#bdcde0}.cardtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}.avatar{height:34px;width:34px;border-radius:9px;background:#edf2f9;color:#31517e;display:grid;place-items:center;font-weight:800}.save{border:0;background:none;color:#9aa5b4;cursor:pointer;font-size:19px;padding:2px}.save.on{color:#315d9c}.company{font-size:11px;color:#637189;font-weight:700}.title{font-size:14px;line-height:1.35;margin:5px 0 9px;min-height:38px}.loc{font-size:11px;color:#78869a;min-height:15px}.fit{font-size:10px;color:#3c765f;margin:9px 0 0;font-weight:700}.details{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:11px 0}.details div{background:#f6f8fb;border-radius:7px;padding:8px}.details small{font-size:9px;color:#8995a5;display:block}.details b{font-size:11px;display:block;margin-top:4px}.tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:11px}.tags span{font-size:9px;color:#52647d;background:#eff3f8;padding:4px 6px;border-radius:5px}.foot{border-top:1px solid #edf0f4;padding-top:9px;margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:6px}.src{font-size:9px;color:#98a2b0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.apply{font-size:11px;color:#28558e;font-weight:800;text-decoration:none;white-space:nowrap}.empty,.notice{background:#fff;border-radius:12px;text-align:center;padding:35px 18px;border:1px dashed #d7e0eb;color:#7b8798}.empty b{display:block;color:#2c3a50;margin-bottom:7px}.notice{background:#fff8e8;border-style:solid;border-color:#f0dfb8;text-align:left;font-size:12px;padding:12px;color:#765f2b;margin-bottom:14px}.company-panel{margin-top:25px;background:#fff;border:1px solid #e5eaf1;border-radius:12px;overflow:hidden}.company-toggle{width:100%;border:0;background:#fff;padding:15px 16px;display:flex;justify-content:space-between;cursor:pointer;font-weight:700;color:#34445d}.company-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:0 14px 14px}.company-grid a{padding:10px;border:1px solid #edf0f4;border-radius:8px;text-decoration:none;color:#34445d;display:flex;justify-content:space-between;gap:8px;align-items:center}.company-grid strong{font-size:10px}.company-grid span{font-size:9px;color:#3e659a;white-space:nowrap}.footnote{display:flex;justify-content:space-between;gap:12px;margin:24px 2px 4px;color:#9aa4b2;font-size:10px}.hidden{display:none!important}
+@media(max-width:1250px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:970px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.company-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:680px){.wrap{padding:23px 14px}.topbar{padding:0 14px}.hero{align-items:flex-start;flex-direction:column}.hero h1{font-size:26px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.toolbar select{flex:1}.section-head{align-items:flex-start;flex-direction:column}.company-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.footnote{flex-direction:column}}@media(max-width:390px){.grid{grid-template-columns:1fr}.company-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="brand"><div class="mark">J</div><div><strong>My Job Dashboard</strong><small>Personalized IT opportunities</small></div></div><div class="refresh">Daily refresh configured</div></header>
+<main class="wrap">
+<section class="hero"><div><p class="eyebrow">YOUR PERSONAL JOB SEARCH</p><h1>Find your next opportunity.</h1><p class="sub">Java Full Stack · Java + AI · Backend · Full Stack Engineering</p></div><div class="profile">5+ years · India & International</div></section>
+<section class="stats"><div class="stat"><span>Active matching jobs</span><b id="total">0</b></div><div class="stat"><span>India</span><b id="india">0</b></div><div class="stat"><span>International</span><b id="international">0</b></div><div class="stat"><span>Saved jobs</span><b id="savedCount">0</b></div></section>
+<section class="toolbar"><label class="search">⌕ <input id="q" placeholder="Search job title, company or skill"></label><select id="country"><option>All locations</option><option>India</option><option>International</option></select><select id="mode"><option>Any work mode</option><option>Remote</option><option>Hybrid</option><option>Onsite</option></select><select id="sort"><option>Newest first</option><option>Best match</option></select><button id="savedOnly">☆ Saved</button></section>
+<div class="section-head"><div><h2 id="heading">Latest opportunities</h2><p id="count">0 active listings · employer experience requirements shown when disclosed</p></div><div class="updated" id="updated">Waiting for first refresh</div></div>
+<div id="notice" class="notice hidden"></div><div id="empty" class="empty"><b>No verified active jobs yet</b>Run the daily GitHub Actions job collector to populate your dashboard.</div><section id="jobs" class="grid"></section>
+<section class="company-panel"><button id="companyToggle" class="company-toggle"><span>▦ Company career pages (<span id="companyCount">0</span>)</span><span id="companyToggleText">Show +</span></button><div id="companies" class="company-grid hidden"></div></section>
+<div class="footnote"><span>Personal job search · free-tier architecture</span><span>Source links and experience details are retained; no jobs are invented.</span></div>
+</main>
+<script>
+const PRIMARY=['Java','Java 8','Java 17','Spring Boot','Spring AI','Microservices','REST API','React','Angular','TypeScript','JavaScript','Oracle','SQL','MongoDB','AWS','EC2','S3','RDS','Kafka','Docker','Claude','GPT','LLM','Generative AI','AI-assisted software development'];
+const SECONDARY=['Python','Artificial Intelligence','Machine Learning','RAG','Databricks','Node.js','Express.js','Kubernetes','Google Cloud','Gemini','Agent Development Kit','MCP','A2A','LangChain4j'];
+let allJobs=[],savedIds=new Set(),savedOnly=false;
+try{savedIds=new Set(JSON.parse(localStorage.getItem('savedJobs')||'[]'))}catch(e){savedIds=new Set()}
+function matching(job){const text=((job.title||'')+' '+(job.description||'')+' '+(job.skills||[]).join(' ')).toLowerCase();const p=PRIMARY.filter(x=>text.includes(x.toLowerCase()));const s=SECONDARY.filter(x=>text.includes(x.toLowerCase()));return {primary:p,secondary:s,score:p.length*2+s.length}}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function dateLabel(v){if(!v)return 'Date unavailable';const d=new Date(v);return Number.isNaN(d.getTime())?'Date unavailable':d.toLocaleDateString()}
+function render(){
+ const q=document.getElementById('q').value.toLowerCase().trim(),country=document.getElementById('country').value,mode=document.getElementById('mode').value,sort=document.getElementById('sort').value;
+ let list=allJobs.filter(j=>j.status==='active'&&j.applyUrl);
+ list=list.filter(j=>{const txt=[j.title,j.company,...(j.skills||[])].join(' ').toLowerCase();const ci=String(j.country||'').toLowerCase()==='india';return (!q||txt.includes(q))&&(country==='All locations'||(country==='India'?ci:!ci))&&(mode==='Any work mode'||String(j.workMode||'').toLowerCase()===mode.toLowerCase())&&(!savedOnly||savedIds.has(j.id))});
+ list.sort((a,b)=>sort==='Best match'?matching(b).score-matching(a).score:new Date(b.postedAt||0)-new Date(a.postedAt||0));
+ document.getElementById('total').textContent=allJobs.filter(j=>j.status==='active').length;
+ document.getElementById('india').textContent=allJobs.filter(j=>j.status==='active'&&j.country==='India').length;
+ document.getElementById('international').textContent=allJobs.filter(j=>j.status==='active'&&j.country!=='India').length;
+ document.getElementById('savedCount').textContent=savedIds.size;
+ document.getElementById('count').textContent=list.length+' active listings · employer experience requirements shown when disclosed';
+ document.getElementById('heading').textContent=savedOnly?'Saved opportunities':'Latest opportunities';
+ document.getElementById('savedOnly').classList.toggle('active',savedOnly);
+ document.getElementById('savedOnly').textContent=savedOnly?'★ Saved':'☆ Saved';
+ document.getElementById('empty').classList.toggle('hidden',list.length>0);
+ document.getElementById('jobs').innerHTML=list.map(j=>{
+  const m=matching(j),isSaved=savedIds.has(j.id);
+  return '<article class="card"><div class="cardtop"><div class="avatar">'+esc((j.company||'?').slice(0,1).toUpperCase())+'</div><button class="save '+(isSaved?'on':'')+'" data-save="'+esc(j.id)+'" aria-label="Save job">'+(isSaved?'★':'☆')+'</button></div><div class="company">'+esc(j.company)+'</div><h3 class="title">'+esc(j.title)+'</h3><div class="loc">⌖ '+esc(j.location||j.country||'Location not specified')+'</div><div class="fit">'+(m.primary.length+m.secondary.length)+' matching profile skills</div><div class="details"><div><small>Experience required</small><b>'+esc(j.experience||'Not specified')+'</b></div><div><small>Work mode</small><b>'+esc(j.workMode||'Not specified')+'</b></div></div><div class="tags">'+(j.skills||[]).slice(0,5).map(s=>'<span>'+esc(s)+'</span>').join('')+'</div><div class="foot"><span class="src">'+esc(j.source||'Careers')+' · '+dateLabel(j.postedAt)+'</span><a class="apply" href="'+esc(j.applyUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(j.applyLinkLabel||'View job')+' ↗</a></div></article>';
+ }).join('');
+}
+async function load(){
+ try{
+  const jr=await fetch('./data/jobs.json',{cache:'no-store'}),cr=await fetch('./companies.json',{cache:'no-store'});
+  if(!jr.ok)throw new Error('Job data file not found');
+  const data=await jr.json(),co=cr.ok?await cr.json():{companyWatchlist:[]};
+  allJobs=data.jobs||[];
+  document.getElementById('updated').textContent=data.generatedAt?'Last refresh: '+new Date(data.generatedAt).toLocaleString():'Waiting for first refresh';
+  const companyList=co.companyWatchlist||[];
+  document.getElementById('companyCount').textContent=companyList.length;
+  document.getElementById('companies').innerHTML=companyList.map(c=>'<a href="'+esc(c.careersUrl)+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(c.name)+'</strong><span>Open careers ↗</span></a>').join('');
+  if(data.sourceSummary&&data.sourceSummary.errors&&data.sourceSummary.errors.length){const n=document.getElementById('notice');n.textContent='Some public job sources could not be reached during the last refresh. Listings from successful sources are still shown.';n.classList.remove('hidden')}
+  render();
+ }catch(e){const n=document.getElementById('notice');n.textContent='Job data has not been generated yet. Run the daily refresh workflow to populate this dashboard.';n.classList.remove('hidden')}
+}
+document.getElementById('jobs').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(!b)return;const id=b.dataset.save;savedIds.has(id)?savedIds.delete(id):savedIds.add(id);localStorage.setItem('savedJobs',JSON.stringify(Array.from(savedIds)));render()});
+['q','country','mode','sort'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+document.getElementById('savedOnly').addEventListener('click',()=>{savedOnly=!savedOnly;render()});
+document.getElementById('companyToggle').addEventListener('click',()=>{const el=document.getElementById('companies');el.classList.toggle('hidden');document.getElementById('companyToggleText').textContent=el.classList.contains('hidden')?'Show +':'Hide −'});
+load();
+</script>
+</body>
+</html>
