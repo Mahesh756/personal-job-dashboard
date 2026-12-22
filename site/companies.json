@@ -347,6 +347,18 @@
       "careersUrl": "https://porter.in/careers/",
       "category": "Logistics technology scale-up",
       "coverage": "Career page shortcut — check the employer site for current openings"
+    },
+    {
+      "name": "Canonical",
+      "careersUrl": "https://canonical.com/careers/",
+      "category": "Open-source / platform engineering company",
+      "coverage": "Career page shortcut"
+    },
+    {
+      "name": "Supabase",
+      "careersUrl": "https://supabase.com/careers",
+      "category": "Developer tools / database scale-up",
+      "coverage": "Career page shortcut"
     }
   ]
 }
