@@ -18,7 +18,7 @@ ROLE_RE = re.compile(
     r"ai engineer|generative ai engineer|machine learning engineer|solutions architect|"
     r"technical architect|data engineer)\b", re.I
 )
-EXCLUDE_RE = re.compile(r"\b(intern|internship|graduate|entry.level|junior|trainee|sales|marketing|recruiter|"
+EXCLUDE_RE = re.compile(r"\b(intern|internship|graduate|entry.level|junior|trainee|fresher|sales|marketing|recruiter|"
                         r"account manager|customer success|product manager|business analyst)\b", re.I)
 PRIMARY = PROFILE.get("primarySkills", [])
 SECONDARY = PROFILE.get("secondarySkills", [])
@@ -80,6 +80,26 @@ def get_experience(description):
             return re.sub(r"\s+", " ", match.group(1))
     return "Not specified"
 
+
+def experience_below_profile_floor(experience_text, title=""):
+    text = f"{experience_text or ''} {title or ''}".lower()
+    if re.search(r"\b(fresher|intern|internship|graduate|junior|entry.level|trainee)\b", text):
+        return True
+    numbers = re.findall(r"\d+(?:\.\d+)?", experience_text or "")
+    if not numbers:
+        return False
+    try:
+        values = [float(n) for n in numbers]
+    except ValueError:
+        return False
+    # Exclude clearly early-career jobs below 3 years. Keep unspecified ranges
+    # and stretch roles (e.g. 8-12 years) visible so the user can decide.
+    if len(values) >= 2:
+        return max(values) < 3
+    if "+" not in (experience_text or "") and re.search(r"\b(year|yr)\b", experience_text or "", re.I):
+        return values[0] < 3
+    return False
+
 def matched_skills(title, description, tags=None):
     text = f"{title or ''} {description or ''} {' '.join(tags or [])}".lower()
     primary = [s for s in PRIMARY if re.search(r"(?<![a-z0-9])" + re.escape(s.lower()) + r"(?![a-z0-9])", text)]
@@ -109,6 +129,11 @@ def make_job(company, title, location, source_url, description, posted, source,
     desc = clean_html(description)
     title_text = clean_html(title)
     if not source_url or not ROLE_RE.search(title_text) or EXCLUDE_RE.search(title_text):
+        return None
+    if re.search(r"\b(\.net|c\+\+|c#|sap|servicenow|salesforce|cobol|mainframe|embedded)\b", title_text, re.I) and not re.search(r"\b(java|spring|react|angular|python|aws|generative ai|machine learning)\b", title_text, re.I):
+        return None
+    exp_text = get_experience(desc + " " + title_text)
+    if experience_below_profile_floor(exp_text, title_text):
         return None
     primary, secondary = matched_skills(title_text, desc, tags)
     title_primary, _ = matched_skills(title_text, "", tags)
@@ -238,6 +263,8 @@ def collect_youth4work(jobs, errors):
                     title = clean_html(row.get("title", ""))
                     if not ROLE_RE.search(title) or EXCLUDE_RE.search(title):
                         continue
+                    if re.search(r"\b(\.net|c\+\+|c#|sap|servicenow|salesforce|cobol|mainframe|embedded)\b", title, re.I) and not re.search(r"\b(java|spring|react|angular|python|aws|generative ai|machine learning)\b", title, re.I):
+                        continue
                     raw_skills = row.get("skills") or ""
                     tags = [x.strip() for x in raw_skills.split(",") if x.strip()] if isinstance(raw_skills, str) else raw_skills
                     primary, secondary = matched_skills(title, "", tags)
@@ -249,6 +276,10 @@ def collect_youth4work(jobs, errors):
                     exp = clean_html(str(row.get("experienceYears") or ""))
                     if exp and not re.search(r"\b(year|yr|experience|fresher|month)\b", exp, re.I):
                         exp = exp.strip() + " years"
+                    if not exp:
+                        exp = get_experience(title + " " + clean_html(row.get("summary") or ""))
+                    if experience_below_profile_floor(exp, title):
+                        continue
                     if not exp:
                         exp = "Not specified"
                     job_url = safe_url(row.get("url"))
