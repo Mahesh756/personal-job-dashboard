@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:47:44.296265+00:00",
+  "generatedAt": "2026-12-22T18:48:15.231220+00:00",
   "jobs": [
     {
       "id": "sphere-senior-forward-deployed-ai-engineer-https-www-arbeitnow-com-jobs-companies-sphere-senior-forward-deployed-ai-engineer-munich-49762",
@@ -5551,10 +5551,95 @@
       "source": "Youth4work",
       "sourceJobId": "248133",
       "status": "active"
+    },
+    {
+      "id": "linkedin-job-adroit-java-backend-4502070589",
+      "source": "LinkedIn Jobs",
+      "company": "Adroit India",
+      "title": "Java Back End Engineer",
+      "location": "Hyderabad / Ahmedabad (Hybrid)",
+      "country": "India",
+      "experience": "5\u20138 years",
+      "workMode": "Hybrid",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "SQL",
+        "Microservices",
+        "Kafka"
+      ],
+      "description": "LinkedIn job listing. The posting states 5\u20138 years, Hyderabad/Ahmedabad, hybrid work and contract employment. It asks for Core Java, Spring Boot, REST APIs, SQL, Microservices and Kafka.",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/java-back-end-engineer-at-adroit-india-4502070589",
+      "applyUrl": "https://in.linkedin.com/jobs/view/java-back-end-engineer-at-adroit-india-4502070589",
+      "applyLinkLabel": "View LinkedIn job",
+      "displayDate": "Posted 2 days ago \u00b7 checked 23 Dec 2026",
+      "verifiedAt": "2026-12-22T18:30:00+00:00",
+      "status": "active",
+      "postedAt": ""
+    },
+    {
+      "id": "linkedin-job-persistent-java-backend-4499953640",
+      "source": "LinkedIn Jobs",
+      "company": "Persistent Systems",
+      "title": "Java Backend Developer",
+      "location": "Pune, Maharashtra",
+      "country": "India",
+      "experience": "5\u20138 years",
+      "workMode": "Onsite",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "AWS",
+        "Kafka",
+        "REST APIs",
+        "Terraform",
+        "Python",
+        "AI"
+      ],
+      "description": "LinkedIn job listing for a full-time role. The posting explicitly states 5\u20138 years of professional software engineering experience, with Java, Spring Boot, Microservices, AWS and Kafka. Python and AI-powered application experience are also mentioned.",
+      "sourceUrl": "https://in.linkedin.com/jobs/view/java-backend-developer-at-persistent-systems-4499953640",
+      "applyUrl": "https://in.linkedin.com/jobs/view/java-backend-developer-at-persistent-systems-4499953640",
+      "applyLinkLabel": "View LinkedIn job",
+      "displayDate": "Posted 5 days ago \u00b7 checked 23 Dec 2026",
+      "verifiedAt": "2026-12-22T18:30:00+00:00",
+      "status": "active",
+      "postedAt": ""
+    },
+    {
+      "id": "linkedin-post-epam-java-spring-boot-activity-7482538577818443777",
+      "source": "LinkedIn Post",
+      "company": "EPAM India",
+      "title": "Senior Software Engineer \u2013 Java, REST API & Spring Boot",
+      "location": "Pune / Hyderabad",
+      "country": "India",
+      "experience": "5\u20138 years",
+      "workMode": "Not specified",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "Kafka",
+        "PostgreSQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "description": "Recruiter post advertising EPAM India openings. It states 5\u20138 years (minimum 5+), Pune/Hyderabad, and Java, Spring Boot, REST APIs, Microservices, Kafka, databases and cloud-native tooling. The LinkedIn post is the source link; it mentions contacting the poster for a referral.",
+      "sourceUrl": "https://www.linkedin.com/posts/shuvam-pargal-bbb20b100_senior-software-engineer-java-with-rest-activity-7482538577818443777-aE9f",
+      "applyUrl": "https://www.linkedin.com/posts/shuvam-pargal-bbb20b100_senior-software-engineer-java-with-rest-activity-7482538577818443777-aE9f",
+      "applyLinkLabel": "View LinkedIn post",
+      "displayDate": "Posted 4 days ago \u00b7 checked 23 Dec 2026",
+      "verifiedAt": "2026-12-22T18:30:00+00:00",
+      "status": "active",
+      "postedAt": ""
     }
   ],
   "sourceSummary": {
-    "jobCount": 225,
+    "jobCount": 228,
     "configuredEmployerBoards": 0,
     "errors": [],
     "maxAgeDays": 60,
@@ -5563,6 +5648,7 @@
       "Arbeitnow (Europe/UK-focused)",
       "Jobicy (remote)",
       "Remote OK (remote)",
+      "LinkedIn public listings/posts (manually verified; 7-day expiry)",
       "Configured Greenhouse/Lever/Ashby boards"
     ]
   }
