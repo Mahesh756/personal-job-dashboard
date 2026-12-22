@@ -127,35 +127,11 @@ def work_mode(location, description="", remote=False):
 def india_eligibility(location, description="", remote=False):
     """Classify work eligibility from India only when the posting supports that conclusion."""
     loc = clean_html(location or "").lower()
-    text = (loc + " " + clean_html(description or "")).lower()
+    desc = clean_html(description or "").lower()
+    text = loc + " " + desc
 
     if country_from(location) == "India":
         return ("eligible", "India-based role", "The advertised work location is in India; foreign work authorization is not needed.")
-
-    positive_sponsorship = re.search(
-        r"(visa sponsorship (?:is )?(?:available|provided)|will sponsor (?:a )?visa|"
-        r"work permit sponsorship (?:is )?(?:available|provided)|sponsorship provided)",
-        text, re.I
-    )
-    negative_sponsorship = re.search(
-        r"(no visa sponsorship|visa sponsorship (?:is )?not available|cannot sponsor|"
-        r"does not sponsor|without sponsorship|must already have (?:valid )?work authorization)",
-        text, re.I
-    )
-    if positive_sponsorship and not negative_sponsorship:
-        return ("visa_sponsorship", "Visa sponsorship stated", "The posting explicitly mentions visa or work-permit sponsorship; confirm eligibility with the employer.")
-    if negative_sponsorship:
-        return ("restricted", "No visa sponsorship stated", "The posting says sponsorship is unavailable or requires existing work authorization.")
-
-    explicit_india_remote = bool(
-        re.search(r"\bindia\b", loc)
-        and (remote or re.search(r"\b(remote|work from anywhere|distributed)\b", text))
-    )
-    worldwide_remote = bool(
-        remote and re.search(r"\b(worldwide|anywhere|work from anywhere|remote globally)\b", loc + " " + text)
-    )
-    if explicit_india_remote or worldwide_remote:
-        return ("eligible", "Remote from India permitted", "The posting explicitly includes India or permits worldwide remote work.")
 
     location_limited = bool(re.search(
         r"(us only|usa only|united states only|canada only|uk only|eu only|europe only|"
@@ -164,13 +140,39 @@ def india_eligibility(location, description="", remote=False):
         r"only candidates (?:currently )?(?:located|based) in)",
         text, re.I
     ))
-    if location_limited:
-        return ("restricted", "Location restricted", "The posting restricts applicants to a specified country or region that does not include India.")
+    negative_sponsorship = re.search(
+        r"(no visa sponsorship|visa sponsorship (?:is )?not available|visa sponsorship unavailable|"
+        r"cannot sponsor|does not sponsor|no sponsorship offered|without sponsorship|"
+        r"must already have (?:valid )?work authorization|must be legally authorized to work)",
+        text, re.I
+    )
+    positive_sponsorship = re.search(
+        r"(visa sponsorship (?:is )?(?:available|provided)|visa sponsorship may be available|"
+        r"will sponsor (?:a )?visa|we sponsor (?:work )?visas|work permit sponsorship (?:is )?(?:available|provided)|"
+        r"sponsorship provided)",
+        text, re.I
+    )
+    if positive_sponsorship and not negative_sponsorship:
+        return ("visa_sponsorship", "Visa sponsorship stated", "The posting explicitly mentions visa or work-permit sponsorship; confirm eligibility with the employer.")
+    if negative_sponsorship or location_limited:
+        return ("restricted", "Location / work authorization restricted", "The posting restricts the location or requires existing work authorization; it does not confirm an India-based option.")
+
+    explicit_india_remote = bool(
+        re.search(r"\bindia\b", loc)
+        and (remote or re.search(r"\b(remote|work from anywhere|distributed)\b", text))
+    )
+    worldwide_remote = bool(
+        remote and (
+            re.search(r"\b(anywhere|worldwide|world-wide|global remote)\b", loc)
+            or re.search(r"\b(work from anywhere|remote worldwide|worldwide remote|remote globally|work remotely from anywhere)\b", desc)
+        )
+    )
+    if explicit_india_remote or worldwide_remote:
+        return ("eligible", "Remote from India permitted", "The posting explicitly includes India or expressly permits worldwide remote work.")
 
     if remote:
         return ("unknown", "Remote — India eligibility unclear", "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.")
     return ("unknown", "International — work authorization unclear", "The posting does not confirm India eligibility or visa sponsorship.")
-
 
 def safe_url(value):
     parsed = urllib.parse.urlparse(str(value or ""))
@@ -487,6 +489,14 @@ def main():
     collect_greenhouse(jobs, errors); collect_lever(jobs, errors); collect_ashby(jobs, errors)
     collect_curated_jobs(jobs, errors)
     refresh_jobicy_status(jobs, errors)
+    # Re-evaluate every item, including old Jobicy listings retained after status verification.
+    for job in jobs:
+        eligibility_status, eligibility_label, eligibility_note = india_eligibility(
+            job.get("location"), job.get("description", ""), str(job.get("workMode", "")).lower() == "remote"
+        )
+        job["indiaEligibilityStatus"] = eligibility_status
+        job["indiaEligibilityLabel"] = eligibility_label
+        job["indiaEligibilityNote"] = eligibility_note
     unique = {}
     for job in jobs:
         unique[(job["company"].casefold(), job["title"].casefold(), (job.get("sourceUrl") or job["applyUrl"]).casefold())] = job
