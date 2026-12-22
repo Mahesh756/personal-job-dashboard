@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:21:25.611555+00:00",
+  "generatedAt": "2026-12-22T18:22:42.278404+00:00",
   "jobs": [
     {
       "id": "sphere-senior-forward-deployed-ai-engineer-https-www-arbeitnow-com-jobs-companies-sphere-senior-forward-deployed-ai-engineer-munich-49762",
@@ -120,28 +120,6 @@
       "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/cogna/platform-engineer-london-236617",
       "applyLinkLabel": "View on Arbeitnow",
       "postedAt": "2026-12-22T15:40:22+00:00",
-      "expiryAt": "",
-      "source": "Arbeitnow",
-      "sourceJobId": "",
-      "status": "active"
-    },
-    {
-      "id": "sparta-global-junior-ai-engineer-8th-feb-https-www-arbeitnow-co-uk-jobs-companies-sparta-global-junior-ai-engineer-8th-feb-london-415727",
-      "company": "Sparta Global",
-      "title": "Junior AI Engineer - 8th Feb",
-      "location": "London",
-      "country": "International",
-      "experience": "Not specified",
-      "workMode": "Remote",
-      "skills": [
-        "Python",
-        "Machine Learning"
-      ],
-      "description": "Junior AI Engineer About Sparta Global Embark on a transformative career journey with Sparta Global, where diversity, innovation, and passion for technology converge. We welcome individuals from all backgrounds, offering not just jobs, but dynamic careers in the tech industry. You'll work alongside enthusiastic professionals, receiving top-tier training and mentorship to hone your skills for success in both public and private sectors. Our commitment to designing impactful careers and coaching future leaders is evident in our over 10 prestigious awards in Learning & Development and Equality, Diversity & Inclusion. As a Top 20 Employer for Social Mobility and a proud B-Corp certified organisation, we're not just advancing careers; we're fostering a more diverse, equitable, and inclusive tech landscape. Join us in shaping the future of technology - where your growth is our mission, and your success, our pride. Apply now to be part of our award-winning team at Sparta Global. About this role As a Junior AI Engineer, you will support the design, development and deployment of AI-driven solutions that address real-world client challenges. Working closely with senior engineers, data scientists and consultants, you will contribute to projects across a range of industries, gaining hands-on experience in both technical delivery and client-facing work. You will assist in building, training and evaluating machine learning models, including data preparation, feature engineering and model testing. You will write clean, well-documented code and support the integration of AI solutions into existing systems and workflows. A key part of the role involves analysing data, identifying patterns and helping translate analytical insights into practical recommendations. Beyond technical delivery, you will play an active role in collaborative problem-solving. This includes participating in workshops, stand-ups and design discussions, and clearly communicating technical concepts to non-technical stakeholders. You will be expected to ask thoughtful questions, seek feedback and continuously develop your skills in a fast-paced consultancy environment. You will also support best practices around model governance, ethical AI and data security, ensuring solutions are robust, explainable and aligned with client and regulatory expectations. As part of a growing team, you will contribute to inte",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/sparta-global/junior-ai-engineer-8th-feb-london-415727",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/sparta-global/junior-ai-engineer-8th-feb-london-415727",
-      "applyLinkLabel": "View on Arbeitnow",
-      "postedAt": "2026-12-22T15:40:21+00:00",
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
@@ -4763,6 +4741,31 @@
       "seniority": "Any"
     },
     {
+      "id": "supabase-software-engineer-auth-https-jobicy-com-jobs-153449-software-engineer-auth",
+      "company": "Supabase",
+      "title": "Software Engineer - Auth",
+      "location": "Anywhere",
+      "country": "International",
+      "experience": "4+ years",
+      "workMode": "Remote",
+      "skills": [
+        "TypeScript",
+        "JavaScript",
+        "AWS",
+        "Kubernetes"
+      ],
+      "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the role Auth , written in Go (server) and with client libraries for TypeScript , SSR and for other frameworks and technologies, is one of the most popular products in the Supabase stack. We are seeking someone to help us build new and maintain existing Auth features. What you\u2019ll be responsible for Designing and implementing secure, scalable authentication features in Go and TypeScript. Working across the stack: from server-side protocols to client-side libraries for frameworks like Next.js. Owning the performance, reliability, and scalability of the Auth server across Supabase's infrastructure. Contributing to the evolution of our Auth architecture, including support for OAuth, OIDC, SAML, and other protocols. Planning and executing safe database migrations across a large fleet of Postgres instances. Building and improving observability: metrics, tracing, alerting, and dashboards to keep the system healthy at scale. Writing and reviewing RFCs as part of our product development process. Collaborating with engineers across Supabase to ensure a seamless experience for developers using our tools. Supporting the community and responding to developer feedback on GitHub, Discord, and other channels. You might be a good fit if you (Required) Have 4+ years of professional experience writing and shipping Go in production. (Required) Have 2+ years of professional experience working on an authentication system (implementing protocol support, maintenance at scale). (Required) Have strong relational database experience (Postgres or MySQL); Postgres experience is a bonus. Have strong knowledge of TypeScript in addition to Go (languages used daily). Have strong knowledge of web technology fundamentals (cookies, sessions, JWT, HTTP, browser APIs). Have good knowledge of and deep interest in authentication security (passwords, protocols such as OAuth, OIDC or SAML, cryptography fundamentals such as hash functions, signatures and ciphers). Have experience working with multiple web frameworks like Next.js (or other SSR alternative in the JavaScript space) and traditional web frameworks like Ruby on ",
+      "applyUrl": "https://jobicy.com/jobs/153449-software-engineer-auth",
+      "sourceUrl": "https://jobicy.com/jobs/153449-software-engineer-auth",
+      "applyLinkLabel": "View on Jobicy",
+      "postedAt": "2026-12-19T02:46:56+00:00",
+      "expiryAt": "2027-01-19T23:59:59+00:00",
+      "source": "Jobicy",
+      "sourceJobId": "153449",
+      "status": "active",
+      "seniority": "Any"
+    },
+    {
       "id": "wavestone-germany-ag-senior-ai-engineer-genai-engineer-m-w-d-rag-azure-ref-nr-48631-https-www-arbeitnow-ch-jobs-companies-wavestone-germany-ag-senior-ai-engineer-genai-engineer-rag",
       "company": "Wavestone Germany AG",
       "title": "Senior AI Engineer / GenAI Engineer (m/w/d) - RAG & Azure (Ref.Nr.: 48631)",
@@ -5060,10 +5063,62 @@
       "source": "Remote OK",
       "sourceJobId": "",
       "status": "active"
+    },
+    {
+      "id": "palmstreet-senior-backend-software-engineer-asia-https-jobicy-com-jobs-153195-senior-backend-software-engineer-asia",
+      "company": "Palmstreet",
+      "title": "Senior+ Backend Software Engineer - Asia",
+      "location": "China",
+      "country": "International",
+      "experience": "5+ years",
+      "workMode": "Remote",
+      "skills": [
+        "React",
+        "JavaScript",
+        "AWS",
+        "Docker",
+        "Claude",
+        "Node.js",
+        "Kubernetes"
+      ],
+      "description": "About Palmstreet: Palmstreet is the #1 live shopping platform for rare plants, handmade crafts, & unique goods. Founded in 2020 by Instagram and Apple veterans, Palmstreet began as a plant identification app and quickly evolved into a trailblazer in live shopping, beginning with plant sellers. Fueled by a passionate, plant-loving community, we rapidly expanded into new categories to better serve our fast-growing audience. Our vision is to become the \u201cWorld\u2019s Online Main Street,\u201d bringing the charm of in-person shopping to engaging, social online experiences. Backed by top Silicon Valley VCs and powered by a nimble, empathetic team, we\u2019ve grown our GMV by 500x in the last 18 months. As we continue shaping the future of social commerce, we\u2019re looking for talented individuals who are excited to grow with us and join our mission. The Opportunity: Palmstreet is looking for a Senior Software Engineer to join the team. As a Senior Software Engineer, you will lead the team on key architectural decisions, work on core user experiences like instant bidding and live interactions, develop scalable architecture to handle millions of users, innovate core features like live streaming and checkout processes, and maintain a reliable deployment pipeline. Responsibilities: Build and maintain robust backend services and APIs that power both web and mobile applications using Node.js Work closely with PM and design to build scalable products and services Establish self as an owner of a particular component, feature, or system with expert end-to-end understanding Successfully complete projects at large scope while maintaining a consistently high level of productivity Take active ownership of DevOps responsibilities including CI/CD pipelines, infrastructure management, deployment automation, and system reliability Leverage AI coding tools (Cursor, Codex, Claude Code) to accelerate development velocity and improve code quality Qualifications: BS (or higher) in Computer Science Bilingual proficiency in English and Mandarin 5+ years experience building highly scalable and reliable infrastructure Payment system experience preferred Hands-on DevOps experience: CI/CD, infrastructure as code, containerization (Kubernetes, Docker), and cloud platforms (GCP/AWS) Proficiency with AI-assisted development tools (Cursor, Codex, Claude Code) preferred Experience building high-concurrency systems",
+      "applyUrl": "https://jobicy.com/jobs/153195-senior-backend-software-engineer-asia",
+      "sourceUrl": "https://jobicy.com/jobs/153195-senior-backend-software-engineer-asia",
+      "applyLinkLabel": "View on Jobicy",
+      "postedAt": "2026-12-17T02:41:12+00:00",
+      "expiryAt": "2027-01-17T23:59:59+00:00",
+      "source": "Jobicy",
+      "sourceJobId": "153195",
+      "status": "active",
+      "seniority": "Senior"
+    },
+    {
+      "id": "supabase-ai-platform-engineer-https-jobicy-com-jobs-155385-ai-platform-engineer",
+      "company": "Supabase",
+      "title": "AI Platform Engineer",
+      "location": "Anywhere",
+      "country": "International",
+      "experience": "Not specified",
+      "workMode": "Remote",
+      "skills": [
+        "LLM",
+        "Python",
+        "MCP"
+      ],
+      "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We are hiring a AI Platform Engineer to build the execution layer for Supabase's internal AI systems. Supabase is building an AI-native internal operating system: a common way of working across the company where AI carries a meaningful share of the operational load rather than sitting alongside it as an assistant. We are standing up a new central team to build those systems, enable the teams, and embed AI operations throughout the organization. You are the engineer on that team. The execution layer is yours. You will build the platform that actually runs agents: an event-triggered queue, a headless model-agnostic runtime, durable state so work survives a restart, a human review gate, atomic rollback, and full logging of every prompt, tool call and decision so any run can be reconstructed. You will build the evaluation layer that makes any of it trustworthy, because an agent that cannot be measured cannot be trusted with anything beyond reading. And you will build the agents themselves, across everything from executive reporting down to a layer of agents that watch the platform and improve it. This is a governance-heavy environment by design, and that is the interesting part of the problem. Agents are risk-tiered from read-only internal data through to external-facing output, with review depth, evaluation requirements and human approval scaling by tier. Some capabilities are permanently off limits: an agent may read and report, it may carry a human-authored update into a system of record once a human consents, and it may initiate contact within a strict budget, but it may never autonomously write a commitment (an owner, a due date, a status) into a shared work system. Your job is to make that structurally impossible rather than merely forbidden. You will be the only engineer on this platform. You will close open architecture decisions yourself, own the infrastructure end to end, and instrument the system so it reports its own return. What You'll Be Responsible For In this role, you'll: Ship the agent platform to production. An event-triggered queue, a headless model-agnost",
+      "applyUrl": "https://jobicy.com/jobs/155385-ai-platform-engineer",
+      "sourceUrl": "https://jobicy.com/jobs/155385-ai-platform-engineer",
+      "applyLinkLabel": "View on Jobicy",
+      "postedAt": "2026-12-16T02:56:11+00:00",
+      "expiryAt": "2027-01-16T23:59:59+00:00",
+      "source": "Jobicy",
+      "sourceJobId": "155385",
+      "status": "active",
+      "seniority": "Director"
     }
   ],
   "sourceSummary": {
-    "jobCount": 203,
+    "jobCount": 205,
     "configuredEmployerBoards": 0,
     "errors": [],
     "maxAgeDays": 60,
