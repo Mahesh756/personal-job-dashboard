@@ -1,0 +1,31 @@
+{
+  "companyWatchlist": [
+    {"name":"Charles Schwab","careersUrl":"https://www.schwabjobs.com/India","coverage":"India"},
+    {"name":"Eli Lilly","careersUrl":"https://careers.lilly.com/","coverage":"India + international"},
+    {"name":"Goldman Sachs","careersUrl":"https://www.goldmansachs.com/worldwide/india/careers/","coverage":"India + international"},
+    {"name":"Google","careersUrl":"https://www.google.com/about/careers/applications/","coverage":"India + international"},
+    {"name":"Google Operations Center","careersUrl":"https://www.google.com/about/careers/applications/","coverage":"India"},
+    {"name":"Optum","careersUrl":"https://www.unitedhealthgroup.com/careers/in/work.html","coverage":"India + international"},
+    {"name":"Deloitte","careersUrl":"https://www.deloitte.com/global/en/careers.html","coverage":"India + international"},
+    {"name":"JPMorgan Chase","careersUrl":"https://careers.jpmorgan.com/","coverage":"India + international"},
+    {"name":"Wells Fargo","careersUrl":"https://www.wellsfargojobs.com/","coverage":"India + international"},
+    {"name":"Microsoft","careersUrl":"https://jobs.careers.microsoft.com/global/en/search","coverage":"India + international"},
+    {"name":"Amazon","careersUrl":"https://www.amazon.jobs/","coverage":"India + international"},
+    {"name":"Oracle","careersUrl":"https://www.oracle.com/careers/","coverage":"India + international"},
+    {"name":"Adobe","careersUrl":"https://careers.adobe.com/","coverage":"India + international"},
+    {"name":"Walmart Global Tech","careersUrl":"https://careers.walmart.com/","coverage":"India + international"},
+    {"name":"Salesforce","careersUrl":"https://careers.salesforce.com/","coverage":"India + international"},
+    {"name":"ServiceNow","careersUrl":"https://careers.servicenow.com/","coverage":"India + international"},
+    {"name":"Qualcomm","careersUrl":"https://careers.qualcomm.com/","coverage":"India + international"},
+    {"name":"PayPal","careersUrl":"https://careers.pypl.com/","coverage":"India + international"},
+    {"name":"Uber","careersUrl":"https://www.uber.com/us/en/careers/","coverage":"India + international"},
+    {"name":"Accenture","careersUrl":"https://www.accenture.com/in-en/careers","coverage":"India + international"},
+    {"name":"IBM","careersUrl":"https://www.ibm.com/careers","coverage":"India + international"},
+    {"name":"EPAM","careersUrl":"https://www.epam.com/careers","coverage":"India + international"},
+    {"name":"Thoughtworks","careersUrl":"https://www.thoughtworks.com/careers","coverage":"India + international"},
+    {"name":"Infosys","careersUrl":"https://career.infosys.com/","coverage":"India + international"},
+    {"name":"TCS","careersUrl":"https://www.tcs.com/careers","coverage":"India + international"},
+    {"name":"Capgemini","careersUrl":"https://www.capgemini.com/careers/","coverage":"India + international"},
+    {"name":"Cognizant","careersUrl":"https://careers.cognizant.com/","coverage":"India + international"}
+  ]
+}
