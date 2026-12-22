@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:08:22.842543+00:00",
+  "generatedAt": "2026-12-22T19:09:28.365967+00:00",
   "jobs": [
     {
       "id": "swissprime-technologies-ag-senior-full-stack-developer-m-w-d-50-100-https-www-arbeitnow-ch-jobs-companies-swissprime-technologies-ag-senior-full-stack-developer-50-100-horgen-29546",
@@ -7077,69 +7077,6 @@
       "availabilityNote": ""
     },
     {
-      "id": "quoretex-senior-full-stack-developer",
-      "source": "QuoreTex Careers",
-      "company": "QuoreTex Technologies",
-      "title": "Senior Full Stack Developer",
-      "location": "Remote / India",
-      "country": "India",
-      "experience": "5+ years",
-      "workMode": "Remote",
-      "skills": [
-        "Java",
-        "Spring Boot",
-        "React",
-        "TypeScript",
-        "Python",
-        "AWS",
-        "AI",
-        "LLM"
-      ],
-      "description": "Company career page currently labels this full-time opening as Remote / India, 5+ years. The page lists React, TypeScript, Java Spring Boot, Python FastAPI, AWS and AI/LLM architectures.",
-      "sourceUrl": "https://quore-tex.com/careers",
-      "applyUrl": "https://quore-tex.com/careers",
-      "verifiedAt": "2026-12-22T18:30:00+00:00",
-      "displayDate": "Now hiring \u00b7 checked 23 Dec 2026",
-      "status": "active",
-      "indiaEligibilityStatus": "eligible",
-      "indiaEligibilityLabel": "India-based role",
-      "indiaEligibilityNote": "The advertised work location is in India; foreign work authorization is not needed.",
-      "applyLinkLabel": "View on QuoreTex Careers",
-      "matchCategory": "Full-stack development",
-      "availabilityNote": "Small technology company; review its company details and employment terms before sharing sensitive documents.",
-      "postedAt": ""
-    },
-    {
-      "id": "talentica-python-ai-engineer",
-      "source": "Talentica Careers",
-      "company": "Talentica Software",
-      "title": "Software Engineer \u2013 Python + AI",
-      "location": "India (Talentica offices)",
-      "country": "India",
-      "experience": "5+ years",
-      "workMode": "Onsite",
-      "skills": [
-        "Python",
-        "AI",
-        "Machine Learning",
-        "Software Engineering",
-        "AI-assisted Workflows"
-      ],
-      "description": "Talentica's current openings page lists a Software Engineer \u2013 Python + AI role at 5+ years. The company states team members work from its offices in India. Adjacent match because Python/AI are secondary rather than the main Java stack in the profile.",
-      "sourceUrl": "https://www.talentica.com/careers/",
-      "applyUrl": "https://www.talentica.com/careers/",
-      "verifiedAt": "2026-12-22T18:30:00+00:00",
-      "displayDate": "Current opening listed \u00b7 checked 23 Dec 2026",
-      "status": "active",
-      "indiaEligibilityStatus": "eligible",
-      "indiaEligibilityLabel": "India-based role",
-      "indiaEligibilityNote": "The advertised work location is in India; foreign work authorization is not needed.",
-      "applyLinkLabel": "View on Talentica Careers",
-      "matchCategory": "Adjacent AI / Python role",
-      "postedAt": "",
-      "availabilityNote": ""
-    },
-    {
       "id": "nexturn-senior-devops-engineer",
       "source": "NexTurn Careers",
       "company": "NexTurn",
@@ -7272,7 +7209,7 @@
     }
   ],
   "sourceSummary": {
-    "jobCount": 257,
+    "jobCount": 255,
     "configuredEmployerBoards": 0,
     "errors": [],
     "maxAgeDays": 60,
