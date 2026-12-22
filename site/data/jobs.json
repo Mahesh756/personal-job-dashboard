@@ -1,6 +1,32 @@
 {
-  "generatedAt": "2026-12-22T18:48:15.231220+00:00",
+  "generatedAt": "2026-12-22T19:04:54.719659+00:00",
   "jobs": [
+    {
+      "id": "swissprime-technologies-ag-senior-full-stack-developer-m-w-d-50-100-https-www-arbeitnow-ch-jobs-companies-swissprime-technologies-ag-senior-full-stack-developer-50-100-horgen-29546",
+      "company": "Swissprime Technologies AG",
+      "title": "Senior Full Stack Developer (m/w/d) 50-100%",
+      "location": "Horgen",
+      "country": "International",
+      "experience": "Not specified",
+      "workMode": "Remote",
+      "skills": [
+        "REST API",
+        "JavaScript",
+        "SQL"
+      ],
+      "description": "Die Swissprime Technologies AG ist ein Tech-Unternehmen mit Sitz in Horgen (ZH). Wir entwickeln und betreiben mit KleverKey und DCS EntryGo zwei moderne cloud-basierte Zutrittskontroll-Systeme. Alles ist vollst\u00e4ndig digitalisiert \u2013 Marketing, Sales, Entwicklung und Business Development. Unsere Vision: Seamless Access for Business Premises Das Team Dein Team in Horgen ist motiviert und immer auf der Suche nach den besten L\u00f6sungen. In deiner Rolle als Senior Full Stack Developer hast du einen direkten Einfluss auf die Weiterentwicklung und Verbesserung unserer Software-as-a-Service L\u00f6sung. Aufgaben Analyse von Erweiterungsw\u00fcnschen und deren saubere und effiziente Umsetzung Weiterentwicklung einer bestehenden Webapplikation (Back- und Frontend), einer REST API und diversen Command-Line Tools Betrieb der Webapplikation in Azure Unterst\u00fctzung beim Support Selbst\u00e4ndiges Aneignen von branchenspezifischen Kenntnissen und fehlendem technischem Wissen Qualifikation Du verf\u00fcgst \u00fcber eine technische Ausbildung (ETH, FH) in Informatik oder Elektrotechnik Mehrj\u00e4hrige Berufserfahrung als Full Stack Developer mit C#, ASP.NET, SQL, HTML, CSS und JavaScript Du hast zus\u00e4tzlich Erfahrung mit Unit Testing, CI/CD, Micro Services, so wie REST APIs und bist interessiert, m\u00f6glichst fehlerfreie und stabile Software zu schreiben Du bist bereit Verantwortung zu \u00fcbernehmen und hast Freude an einer sauberen technischen Umsetzung (Clean Code) Gute Sprachkenntnisse in Deutsch und English Du bist bereits mit unserem Tech-Stack vertraut oder motiviert Dich darin einzuarbeiten Du unters\u00fctzt das Team beim Support, Fullfillment-Prozess und der Betreuung des Marketing-Automation Stack Tech-Stack: C#, SQL, JavaScript, HTML, CSS NET Core, jQuery, Twitter Bootstrap, Kendo UI, Vue.js, Entity Framework, MSTest OpenAPI (Swagger) IdentityServer4 (OpenID) MQTT, BLE Azure DevOps (Boards, Pipelines, GIT Repos) Azure Cloud Services (App Services, Functions, SQL DB, IoT Hub, Key Vault, Application Gateway, Application Insights etc.) Zapier Benefits Du erh\u00e4lst viel Gestaltungsfreiheit. Vertrauen steht bei uns an erster Stelle Arbeiten Remote oder in unserem modernen Office in Horgen Zusammenarbeit mit einem aufgeschlossenen und motivierten Team, das ein ehrliches, positives, aber herausforderndes Arbeitsumfeld sch\u00e4tzt Raum und M\u00f6glichkeiten f\u00fcr Mitgestaltung, Kreativit\u00e4t und pers\u00f6nliche Weiterentwicklung Tei",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swissprime-technologies-ag/senior-full-stack-developer-50-100-horgen-295463",
+      "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/swissprime-technologies-ag/senior-full-stack-developer-50-100-horgen-295463",
+      "applyLinkLabel": "View on Arbeitnow",
+      "postedAt": "2026-12-22T18:00:34+00:00",
+      "expiryAt": "",
+      "source": "Arbeitnow",
+      "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
+      "status": "active"
+    },
     {
       "id": "sphere-senior-forward-deployed-ai-engineer-https-www-arbeitnow-com-jobs-companies-sphere-senior-forward-deployed-ai-engineer-munich-49762",
       "company": "Sphere",
@@ -22,6 +48,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -49,6 +78,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -73,6 +105,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -99,6 +134,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -123,6 +161,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -149,6 +190,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -176,6 +220,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -203,6 +250,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -229,6 +279,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -259,6 +312,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -283,6 +339,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -313,6 +372,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -343,6 +405,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -367,6 +432,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -393,6 +461,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -419,6 +490,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -445,6 +519,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -470,6 +547,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -495,6 +575,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -525,6 +608,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -555,6 +641,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -582,6 +671,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -609,6 +701,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -636,6 +731,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -660,6 +758,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active"
     },
     {
@@ -685,6 +786,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -710,6 +814,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -738,6 +845,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -766,6 +876,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -788,6 +901,34 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
+      "status": "active"
+    },
+    {
+      "id": "itility-b-v-senior-test-automation-engineer-playwright-ai-driven-testing-https-www-arbeitnow-nl-jobs-companies-itility-bv-remote-senior-test-automation-engineer-playwright-ai-drive",
+      "company": "Itility B.V.",
+      "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
+      "location": "Werken op afstand",
+      "country": "International",
+      "experience": "Not specified",
+      "workMode": "Remote",
+      "skills": [
+        "TypeScript",
+        "Python"
+      ],
+      "description": "Bij Itility werken we aan complexe digitale transformaties binnen onder andere semicon, energy, manufacturing, defensie en retail. In deze omgevingen zijn applicaties, integraties, data en platformen nauw met elkaar verbonden en heeft softwarekwaliteit directe impact op de business. Daarom zoeken we een ervaren Senior Test Automation Engineer die verder kijkt dan het automatiseren van testscenario\u2019s. Je combineert diepgaande technische kennis met een brede blik op softwarekwaliteit: je ontwerpt en ontwikkelt geautomatiseerde testoplossingen, denkt mee over de teststrategie en helpt teams structureel slimmer en effectiever te testen. In deze complexe IT-landschappen spelen Playwright, CI/CD en AI-driven testing een belangrijke rol. Je krijgt de ruimte om technische keuzes te maken, verbeteringen te initi\u00ebren en richting te geven aan testautomatisering. Bij Itility krijg je de ruimte om organisaties te helpen hun softwarekwaliteit en testvolwassenheid naar een hoger niveau te brengen. Je werkt samen met collega's die inhoudelijke expertise combineren met een pragmatische aanpak en levert een zichtbare bijdrage aan complexe en impactvolle trajecten. Via onze eigen Itility Academy investeer je continu in je technische expertise en persoonlijke ontwikkeling. Daar hoort natuurlijk ook een aantrekkelijk arbeidsvoorwaardenpakket bij. Naast een salaris dat past bij jouw ervaring, achtergrond en potentie, kun je rekenen op: Een leaseauto met tankpas of een mobiliteitsvergoeding met kilometervergoeding; \u20ac115 onkostenvergoeding per maand; 26 vakantiedagen per jaar; 50% bijdrage aan je ziektekostenverzekering van jou \u00e9n die van je partner; 60% bijdrage aan je pensioenregeling; Een variabele bonusregeling gebaseerd op jouw persoonlijke ontwikkeling en gezamenlijke successen; Laptop en telefoon; Hybride werken; Gebruik van de gym op kantoor. Wat je gaat doen Je werkt nauw samen met softwareontwikkelaars en productteams om kwaliteit vanaf het begin in het ontwikkelproces te verankeren. Je doet ook zelf een deel van het architectuurwerk: je ontwerpt de testarchitectuur en maakt technische keuzes over hoe testframeworks en CI/CD-pipelines op elkaar aansluiten. Je combineert hands-on testautomatisering met een adviserende rol en helpt teams hun testaanpak continu te verbeteren. Je houdt je onder andere bezig met: Ontwerpen, ontwikkelen en onderhouden van schaalbare testautomat",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
+      "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
+      "applyLinkLabel": "View on Arbeitnow",
+      "postedAt": "2026-12-22T12:51:41+00:00",
+      "expiryAt": "",
+      "source": "Arbeitnow",
+      "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active"
     },
     {
@@ -810,6 +951,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -833,6 +977,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -857,6 +1004,38 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
+      "status": "active"
+    },
+    {
+      "id": "vanta-senior-solutions-engineer-ai-security-emea-https-www-arbeitnow-co-uk-jobs-companies-vanta-senior-solutions-engineer-ai-security-emea-london-47894",
+      "company": "Vanta",
+      "title": "Senior Solutions Engineer, AI Security (EMEA)",
+      "location": "London, UK",
+      "country": "International",
+      "experience": "5+ years",
+      "workMode": "Remote",
+      "skills": [
+        "AWS",
+        "LLM",
+        "Python",
+        "Kubernetes",
+        "Google Cloud",
+        "MCP"
+      ],
+      "description": "At Vanta, our mission is to help businesses earn and prove trust. We believe that security should be monitored and verified continuously, and we empower companies to practice better security and prove it with ease. Vanta has a kind and talented team, and while some have prior security experience, many have been successful at Vanta without it. Trust is the defining problem of the AI era, and Vanta is investing heavily in helping companies govern and secure the AI they adopt. If you have spent your career securing systems and want to be at the front of how organisations secure AI, this is the role. At Vanta, our mission is to help customers earn and prove trust. More than 20,000 companies use Vanta to automate compliance, manage risk and prove their security posture to customers, auditors and boards. That foundation gives us something most security vendors lack: deep, continuous context on a company\u2019s assets, people, vendors, controls and risks. In 2026 we launched AI governance capabilities to help organisations see and control the AI they adopt. In November 2026 we announced the acquisition of Pillar Security, an AI security company whose platform discovers AI agents, red teams them through simulated attacks, monitors their behaviour and blocks unauthorised actions at runtime. Pillar\u2019s security research team, which tracks how attackers target AI systems and turns findings into protections, is joining Vanta. Together, Vanta and Pillar are working to turn AI policy into practice: moving AI governance from documents and periodic reviews towards real-time protection while AI systems run. CISOs are under pressure to adopt AI fast while protecting customer data and meeting obligations such as the EU AI Act. We are building the platform that resolves that tension, and EMEA is where much of that regulation is being written. We are hiring Senior Solutions Engineers who bring a security practitioner\u2019s instincts and a real curiosity about how AI systems fail. You will be the technical lead in front of CISOs, security architects and AI leaders, selling the full Vanta platform with AI security at its sharpest edge. You will also help shape how Vanta goes to market in AI security across EMEA, and raise the capability of the Solutions Engineering team around you. This role will be based from our London or Dublin office with an office-centric hybrid schedule. The standard i",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/vanta/senior-solutions-engineer-ai-security-emea-london-47894",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/vanta/senior-solutions-engineer-ai-security-emea-london-47894",
+      "applyLinkLabel": "View on Arbeitnow",
+      "postedAt": "2026-12-22T12:40:15+00:00",
+      "expiryAt": "",
+      "source": "Arbeitnow",
+      "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -880,6 +1059,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -903,6 +1085,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170509",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Any"
     },
@@ -927,6 +1112,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170504",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -977,6 +1165,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active"
     },
     {
@@ -1083,6 +1274,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170453",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -1107,6 +1301,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -1133,6 +1330,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -1155,6 +1355,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -1185,6 +1388,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -1252,6 +1458,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170403",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "Remote from India permitted",
+      "indiaEligibilityNote": "The posting explicitly includes India or permits worldwide remote work.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -1299,6 +1508,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170381",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -1323,6 +1535,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170379",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -1392,6 +1607,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170373",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -1416,6 +1634,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170372",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -1512,6 +1733,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170343",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -1537,6 +1761,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170339",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -1564,6 +1791,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170333",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -1588,6 +1818,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -1610,6 +1843,9 @@
       "expiryAt": "2027-01-22T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163706",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -1665,6 +1901,9 @@
       "expiryAt": "2027-01-22T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163686",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -1737,6 +1976,9 @@
       "expiryAt": "2027-01-22T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163651",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "Remote from India permitted",
+      "indiaEligibilityNote": "The posting explicitly includes India or permits worldwide remote work.",
       "status": "active",
       "seniority": "Director"
     },
@@ -1811,6 +2053,9 @@
       "expiryAt": "2027-01-22T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163627",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -1908,6 +2153,9 @@
       "expiryAt": "2027-01-22T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "156098",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "Remote from India permitted",
+      "indiaEligibilityNote": "The posting explicitly includes India or permits worldwide remote work.",
       "status": "active",
       "seniority": "Any"
     },
@@ -2010,6 +2258,9 @@
       "expiryAt": "2027-01-22T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "150975",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "Remote from India permitted",
+      "indiaEligibilityNote": "The posting explicitly includes India or permits worldwide remote work.",
       "status": "active",
       "seniority": "Midweight"
     },
@@ -2060,6 +2311,31 @@
       "seniority": "Any"
     },
     {
+      "id": "celonis-senior-management-technology-consultant-ai-focus-public-sector-https-www-arbeitnow-com-jobs-companies-celonis-remote-senior-management-technology-consultant-ai-focus-public",
+      "company": "celonis",
+      "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector",
+      "location": "Remote",
+      "country": "International",
+      "experience": "5+ years",
+      "workMode": "Remote",
+      "skills": [
+        "Oracle",
+        "Artificial Intelligence"
+      ],
+      "description": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet.</p></div><p><strong>Help us build effective government in the age of AI.</strong></p> <p>An effective government protects people, ensures security and delivers reliable public services. AI opens up new ways to fulfill this mission. Turning these opportunities into meaningful change together with public institutions is our mission at Celonis.</p> <p>We are continuing to expand our Public Sector team for Germany, Austria and Switzerland. Our ambition is to fundamentally reshape how public authorities work, support decision-making and fulfill their public mandate. To achieve this, we combine Celonis\u2019 experience in improving complex operations with Process Intelligence, the Celonis Context Model and modern AI technologies.</p> <p>For the police, this means fulfilling their core mission: protecting people, ensuring security and maintaining their ability to respond effectively in complex situations. Together with our customers, we want to shape how information, people and AI work together in the future to support this mission effectively.</p> <p>As a Senior Management &amp; Technology Consultant (internal title: <strong>Senior Value Engineer</strong>), you play a central role in this effort. You combine strategic understanding, technological expertise and the ability to inspire people to explore new possibilities. You help shape the solutions we develop, how we demonstrate their value and how they contribute to a growing solution portfolio for the public sector.</p> <h2><strong>Your role</strong></h2> <p>Together with Sales, you take responsibility for the journey from the customer\u2019s initial idea to d",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-public-sector-448986",
+      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-public-sector-448986",
+      "applyLinkLabel": "View on Arbeitnow",
+      "postedAt": "2026-12-22T00:55:46+00:00",
+      "expiryAt": "",
+      "source": "Arbeitnow",
+      "sourceJobId": "",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "Remote from India permitted",
+      "indiaEligibilityNote": "The posting explicitly includes India or permits worldwide remote work.",
+      "status": "active"
+    },
+    {
       "id": "youth4work-250510",
       "company": "Voxvalley Technologies Pvt Ltd",
       "title": "Senior Java Backend Engineer , CPaaS Platform",
@@ -2099,6 +2375,28 @@
       "expiryAt": "",
       "source": "Youth4work",
       "sourceJobId": "250509",
+      "status": "active"
+    },
+    {
+      "id": "youth4work-250463",
+      "company": "MAVEN TECHNOSOFT Pvt Ltd",
+      "title": "QA Automation Engineer (Playwright + JavaScript)",
+      "location": "Noida",
+      "country": "India",
+      "experience": "3 - 6 years",
+      "workMode": "Not specified",
+      "skills": [
+        "Java",
+        "JavaScript"
+      ],
+      "description": "",
+      "applyUrl": "https://www.cos.youth4work.com/maven-technosoft-pvt-ltd/jobs/250463-qa-automation-engineer-playwright-javascript-in-noida",
+      "sourceUrl": "https://www.cos.youth4work.com/maven-technosoft-pvt-ltd/jobs/250463-qa-automation-engineer-playwright-javascript-in-noida",
+      "applyLinkLabel": "View on Youth4work",
+      "postedAt": "2026-12-22T00:00:00+00:00",
+      "expiryAt": "",
+      "source": "Youth4work",
+      "sourceJobId": "250463",
       "status": "active"
     },
     {
@@ -2143,6 +2441,74 @@
       "expiryAt": "",
       "source": "Youth4work",
       "sourceJobId": "250567",
+      "status": "active"
+    },
+    {
+      "id": "youth4work-250538",
+      "company": "Gallup Inc.",
+      "title": "Technical Support Engineer",
+      "location": "Bangalore",
+      "country": "India",
+      "experience": "Not specified",
+      "workMode": "Not specified",
+      "skills": [
+        "Java",
+        "JavaScript",
+        "SQL",
+        "Python"
+      ],
+      "description": "",
+      "applyUrl": "https://www.cos.youth4work.com/gallup-inc_/jobs/250538-technical-support-engineer-in-bangalore",
+      "sourceUrl": "https://www.cos.youth4work.com/gallup-inc_/jobs/250538-technical-support-engineer-in-bangalore",
+      "applyLinkLabel": "View on Youth4work",
+      "postedAt": "2026-12-22T00:00:00+00:00",
+      "expiryAt": "",
+      "source": "Youth4work",
+      "sourceJobId": "250538",
+      "status": "active"
+    },
+    {
+      "id": "youth4work-250527",
+      "company": "Stixis Technologies Pvt Ltd",
+      "title": "Solution Architect, Payments",
+      "location": "Bangalore",
+      "country": "India",
+      "experience": "Not specified",
+      "workMode": "Not specified",
+      "skills": [
+        "Java"
+      ],
+      "description": "",
+      "applyUrl": "https://www.cos.youth4work.com/stixis-technologies-pvt-ltd/jobs/250527-solution-architect-payments-in-bangalore",
+      "sourceUrl": "https://www.cos.youth4work.com/stixis-technologies-pvt-ltd/jobs/250527-solution-architect-payments-in-bangalore",
+      "applyLinkLabel": "View on Youth4work",
+      "postedAt": "2026-12-22T00:00:00+00:00",
+      "expiryAt": "",
+      "source": "Youth4work",
+      "sourceJobId": "250527",
+      "status": "active"
+    },
+    {
+      "id": "youth4work-250521",
+      "company": "Stixis Technologies Pvt Ltd",
+      "title": "QA Engineer (Payments & POS)",
+      "location": "Bangalore",
+      "country": "India",
+      "experience": "Not specified",
+      "workMode": "Not specified",
+      "skills": [
+        "Java",
+        "SQL",
+        "Python"
+      ],
+      "description": "",
+      "applyUrl": "https://www.cos.youth4work.com/stixis-technologies-pvt-ltd/jobs/250521-qa-engineer-payments-pos-in-bangalore",
+      "sourceUrl": "https://www.cos.youth4work.com/stixis-technologies-pvt-ltd/jobs/250521-qa-engineer-payments-pos-in-bangalore",
+      "applyLinkLabel": "View on Youth4work",
+      "postedAt": "2026-12-22T00:00:00+00:00",
+      "expiryAt": "",
+      "source": "Youth4work",
+      "sourceJobId": "250521",
       "status": "active"
     },
     {
@@ -2411,6 +2777,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -2435,6 +2804,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -2465,6 +2837,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -2495,6 +2870,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -2519,6 +2897,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -2541,6 +2922,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -2563,6 +2947,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -2588,6 +2975,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170303",
+      "indiaEligibilityStatus": "restricted",
+      "indiaEligibilityLabel": "Location restricted",
+      "indiaEligibilityNote": "The posting restricts applicants to a specified country or region that does not include India.",
       "status": "active",
       "seniority": "Any"
     },
@@ -2612,6 +3002,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170301",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -2636,6 +3029,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170297",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -2659,6 +3055,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170290",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -2690,6 +3089,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170286",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -2714,6 +3116,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170283",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -2739,6 +3144,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170277",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -2764,6 +3172,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170276",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -2789,6 +3200,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170274",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -2838,6 +3252,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170272",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -2887,6 +3304,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170270",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -3006,6 +3426,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170261",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -3132,6 +3555,34 @@
       "seniority": "Director"
     },
     {
+      "id": "thomson-reuters-sr-automation-qa-engineer-https-remoteok-com-remote-jobs-remote-sr-automation-qa-engineer-thomson-reuters-1139357",
+      "company": "Thomson Reuters",
+      "title": "Sr. Automation QA Engineer",
+      "location": "US Only",
+      "country": "International",
+      "experience": "7 years",
+      "workMode": "Remote",
+      "skills": [
+        "TypeScript",
+        "JavaScript",
+        "Claude",
+        "Python",
+        "MCP"
+      ],
+      "description": "Job Description Are you passionate about the chance to bring your automation and quality assurance experience to a world class organization that is leading the way in both content and technology to serve and protect our citizens home and abroad? Do you have the skills necessary to deliver high-quality client solutions? Then Thomson Reuters Special Services (TRSS) is looking for you! As a Sr. Automation QA Engineer , you will be responsible for developing and reviewing automated solutions, delivering high-quality tests and code contributions. You will be responsible for creating and executing test plans, design, and implementation of the automation framework to support multiple products. As a Sr. Automation QA Engineer , you will also contribute to a variety of areas including: Key Responsibilities Designing and building test structures that are easily maintainable, resilient, performant, and scalable across multiple products. Working with Product Managers and Engineers to clarify requirements and translate them into test plans. Writing and executing Playwright-based functional tests that cover critical user scenarios and workflows. Writing thorough tests that cover edge cases with appropriate ROI for velocity and quality. Leveraging AI-assisted tooling to accelerate test script creation, maintenance, and refactoring, improving test coverage and reducing manual upkeep. Using AI to analyze test failures, suggest root causes, and recommend fixes, working with technical staff to ensure root causes are investigated and resolved. Applying MCP (Model Context Protocol) to connect Claude with requirements systems, defect trackers, and test execution logs for full-context analysis. Collaborating with software development team to design and implement the automation framework needs and recommending Application improvements. Leading technical decisions on test automation architecture and framework direction, including evaluation and adoption of new tools, techniques, and practices. Preparing project status report and management review reports and participate in project review, quality review and audit with the various stakeholders. Functional testing levels may include application integration, system, system/network integration and acceptance testing; may also include non-functional testing such as performance, volume, load, and fallback. Providing leadership and mentors",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
+      "sourceUrl": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
+      "applyLinkLabel": "Apply on employer site",
+      "postedAt": "2026-12-21T04:40:09+00:00",
+      "expiryAt": "",
+      "source": "Remote OK",
+      "sourceJobId": "",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "Remote from India permitted",
+      "indiaEligibilityNote": "The posting explicitly includes India or permits worldwide remote work.",
+      "status": "active"
+    },
+    {
       "id": "dilitrust-staff-software-engineer-https-www-arbeitnow-fr-jobs-companies-dilitrust-staff-software-engineer-paris-la-defense-123108",
       "company": "DiliTrust",
       "title": "Staff Software Engineer",
@@ -3155,6 +3606,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3181,6 +3635,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3202,6 +3659,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3228,6 +3688,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3253,6 +3716,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3278,6 +3744,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3299,6 +3768,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3326,6 +3798,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3351,6 +3826,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3375,6 +3853,9 @@
       "expiryAt": "",
       "source": "Remote OK",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "restricted",
+      "indiaEligibilityLabel": "Location restricted",
+      "indiaEligibilityNote": "The posting restricts applicants to a specified country or region that does not include India.",
       "status": "active"
     },
     {
@@ -3472,6 +3953,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163570",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -3618,6 +4102,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163407",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -3736,6 +4223,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163394",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Director"
     },
@@ -3762,8 +4252,37 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "155988",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
+    },
+    {
+      "id": "workwave-technical-consultant-https-jobicy-com-jobs-153561-technical-consultant",
+      "company": "WorkWave",
+      "title": "Technical Consultant",
+      "location": "UK",
+      "country": "International",
+      "experience": "1\u20133 years",
+      "workMode": "Remote",
+      "skills": [
+        "Oracle",
+        "SQL"
+      ],
+      "description": "We're looking for a Technical Consultant to help deliver customer data migrations and system implementations. You'll work directly with clients and internal implementation teams to convert customer data onto our platform, stand up new customer systems and work on internal technical projects - all while keeping projects on time, on budget, and running smoothly. WHAT YOU'LL DO: Migrate customer data from legacy/source systems onto our platform, including writing and troubleshooting custom scripts where needed Write and run SQL queries to extract, transform, and validate customer data Stand up and configure new customer systems/environments as part of implementation Migrate databases to our Azure cloud platform Communicate directly with customers on requirements, timelines, and expectations Work with Project Managers and Implementation teams to flag risks and keep delivery on track Maintain up-to-date knowledge of our products, tools, and migration methodologies Keep activity reports and project documentation up to date within agreed SLAs Follow company security policies - protecting customer data and reporting any issues WHAT YOU'LL BRING: 1\u20133 years of relevant technical consulting or data engineering experience preferred Experience writing and troubleshooting SQL (ideally Microsoft SQL Server / T-SQL - stored procedures, functions, triggers, indexes) Basic knowledge of REST/SOAP APIs and tools like Postman Basic knowledge of IIS Comfortable communicating with customers on technical requirements Bachelor's degree in IT, Computer Science, or a related field or equivalent work experience Able to work independently and manage your own workload WHAT WOULD ALSO BE AWESOME: Experience with an ETL toolset (e.g. SSIS) Experience with other RDBMS platforms (Oracle, MySQL, Postgres) Experience with BI Tools (PowerBI, Sigma, Izenda) Familiarity with EDI/integration platforms (e.g. Boomi) Advanced Excel/data manipulation skills Compensation Please note that salary estimates provided by websites (LinkedIn, Glassdoor, etc.) and not by WorkWave may not accurately reflect the actual salary range for the position. Additional Information WHAT YOU SHOULD KNOW ABOUT US: \u2022 We are laid back but buttoned up. We offer a casual work environment and remote work flexibility and have a passion for developing creative, innovative best in class solutions that directly contribute to the suc",
+      "applyUrl": "https://jobicy.com/jobs/153561-technical-consultant",
+      "sourceUrl": "https://jobicy.com/jobs/153561-technical-consultant",
+      "applyLinkLabel": "View on Jobicy",
+      "postedAt": "2026-12-21T01:07:31+00:00",
+      "expiryAt": "2027-01-21T23:59:59+00:00",
+      "source": "Jobicy",
+      "sourceJobId": "153561",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "Remote from India permitted",
+      "indiaEligibilityNote": "The posting explicitly includes India or permits worldwide remote work.",
+      "status": "active",
+      "seniority": "Any"
     },
     {
       "id": "carrot-sr-data-engineer-https-jobicy-com-jobs-153597-sr-data-engineer-3",
@@ -3788,6 +4307,9 @@
       "expiryAt": "2027-01-21T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "153597",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "Remote from India permitted",
+      "indiaEligibilityNote": "The posting explicitly includes India or permits worldwide remote work.",
       "status": "active",
       "seniority": "Director"
     },
@@ -3811,6 +4333,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3835,6 +4360,35 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
+      "status": "active"
+    },
+    {
+      "id": "theodo-solution-architect-ai-modernisation-cdi-paris-theodo-https-www-arbeitnow-fr-jobs-companies-theodo-solution-architect-ai-modernisation-cdi-paris-theodo-234317",
+      "company": "Theodo",
+      "title": "Solution Architect AI-Modernisation - CDI Paris - Theodo",
+      "location": "Paris",
+      "country": "International",
+      "experience": "Not specified",
+      "workMode": "Onsite",
+      "skills": [
+        "React",
+        "Claude",
+        "LLM"
+      ],
+      "description": "L\u2019histoire du groupe Theodo et son succ\u00e8s Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean. Theodo connait une croissance exceptionnelle depuis 15 ans : nos \u00e9quipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionn\u00e9s de technologie et d\u2019am\u00e9lioration continue. En 2025, le groupe Theodo g\u00e9n\u00e8re 100M\u20ac de CA. Aujourd\u2019hui, l\u2019ambition du groupe est de se positionner comme le leader de l\u2019IA appliqu\u00e9e au d\u00e9veloppement logiciel, c\u2019est pourquoi nous avons lanc\u00e9 la practice AI Modernisation. Au sein de cette practice, nous accompagnons nos clients dans la modernisation de leurs syst\u00e8mes legacy. Gr\u00e2ce \u00e0 une IA ma\u00eetris\u00e9e et une m\u00e9thode \u00e9prouv\u00e9e, nous allons 3 fois plus vite sur le delivery de ces projets critiques. La practice accompagne principalement des scale-ups comme Qonto ou Doctolib et des grands groupes comme Carrefour, Pernod Ricard, Les Mousquetaires, Urgo, Cdiscount ou Edenred. Si tu veux rejoindre le futur de la tech, tu es au bon endroit ! Ton \u00e9quipe : Ton manager : Quentin Plepl\u00e9, CTO de la practice AI Modernisation Ton bin\u00f4me au quotidien : les Business Developers AI Mod sur les cycles de vente L'\u00e9quipe AI Modernisation (50 personnes : sales, tech leads, software engineers, experts AI coding) et les autres \u00e9quipes sales du groupe sur les ventes complexes, les offsites et les dojos Tu es le premier Solution Architect d\u00e9di\u00e9 \u00e0 la practice : tu participes activement \u00e0 structurer le r\u00f4le, les frameworks d'estimation et les m\u00e9thodes de prototypage Si tu veux rejoindre le futur de la tech, tu es au bon endroit. Tes futures missions En tant que Solution Architect AI Modernisation , tu es le bin\u00f4me technique des sales sur les cycles de vente complexes. Ta mission : concevoir des strat\u00e9gies de migration ing\u00e9nieuses qui rassurent autant la DSI que les m\u00e9tiers, et gagner les deals gr\u00e2ce \u00e0 ta l\u00e9gitimit\u00e9 technique et ta posture de partenaire strat\u00e9gique. Qualification technique et relation avec les r\u00e9f\u00e9rents client Qualifier techniquement les leads entrants : volume de code, d\u00e9pendances, contraintes de conformit\u00e9, maturit\u00e9 IA interne du client Mener les \u00e9changes avec les DSI, RSSI, C",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/theodo/solution-architect-ai-modernisation-cdi-paris-theodo-234317",
+      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/theodo/solution-architect-ai-modernisation-cdi-paris-theodo-234317",
+      "applyLinkLabel": "View on Arbeitnow",
+      "postedAt": "2026-12-20T21:07:46+00:00",
+      "expiryAt": "",
+      "source": "Arbeitnow",
+      "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3860,6 +4414,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3886,6 +4443,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3912,6 +4472,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3934,6 +4497,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3957,6 +4523,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -3980,6 +4549,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4004,6 +4576,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4027,6 +4602,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4050,6 +4628,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4073,6 +4654,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4096,6 +4680,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4123,6 +4710,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4149,6 +4739,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4172,6 +4765,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4198,6 +4794,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4224,6 +4823,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4250,6 +4852,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4276,6 +4881,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4300,6 +4908,9 @@
       "expiryAt": "2027-01-19T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170186",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4324,6 +4935,9 @@
       "expiryAt": "2027-01-19T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170174",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4355,6 +4969,9 @@
       "expiryAt": "2027-01-19T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170154",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4381,6 +4998,9 @@
       "expiryAt": "2027-01-19T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170138",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4406,6 +5026,9 @@
       "expiryAt": "2027-01-19T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170100",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4435,6 +5058,9 @@
       "expiryAt": "2027-01-19T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170085",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4460,6 +5086,9 @@
       "expiryAt": "2027-01-19T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170082",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4487,6 +5116,9 @@
       "expiryAt": "",
       "source": "Remote OK",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "restricted",
+      "indiaEligibilityLabel": "Location restricted",
+      "indiaEligibilityNote": "The posting restricts applicants to a specified country or region that does not include India.",
       "status": "active"
     },
     {
@@ -4515,6 +5147,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4539,6 +5174,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163370",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "Remote from India permitted",
+      "indiaEligibilityNote": "The posting explicitly includes India or permits worldwide remote work.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4564,6 +5202,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163358",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Entry-Level, Junior"
     },
@@ -4588,6 +5229,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163303",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4616,6 +5260,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163255",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4640,6 +5287,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163249",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4666,6 +5316,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163236",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Any"
     },
@@ -4695,6 +5348,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163221",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Director"
     },
@@ -4722,6 +5378,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "155840",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4746,6 +5405,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "155835",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4772,6 +5434,9 @@
       "expiryAt": "2027-01-20T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "153500",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4797,6 +5462,9 @@
       "expiryAt": "",
       "source": "Remote OK",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "restricted",
+      "indiaEligibilityLabel": "Location restricted",
+      "indiaEligibilityNote": "The posting restricts applicants to a specified country or region that does not include India.",
       "status": "active"
     },
     {
@@ -4819,6 +5487,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4843,6 +5514,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -4869,6 +5543,9 @@
       "expiryAt": "2027-01-18T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170036",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4893,6 +5570,9 @@
       "expiryAt": "2027-01-18T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170027",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "Remote from India permitted",
+      "indiaEligibilityNote": "The posting explicitly includes India or permits worldwide remote work.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4918,6 +5598,9 @@
       "expiryAt": "2027-01-18T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "170012",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Any"
     },
@@ -4943,6 +5626,9 @@
       "expiryAt": "2027-01-18T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "169990",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -4967,8 +5653,38 @@
       "expiryAt": "2027-01-18T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "169985",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Senior"
+    },
+    {
+      "id": "simbe-robotics-enterprise-solutions-engineer-retail-tech-https-jobicy-com-jobs-169982-enterprise-solutions-engineer-retail-tech",
+      "company": "Simbe Robotics",
+      "title": "Enterprise Solutions Engineer - Retail Tech",
+      "location": "USA",
+      "country": "International",
+      "experience": "3-5 years",
+      "workMode": "Remote",
+      "skills": [
+        "SQL",
+        "AWS",
+        "Python"
+      ],
+      "description": "Simbe Robotics is a leading retail robotics company providing in-store intelligence solutions that help retailers optimize operations, improve shelf execution, and deliver valuable data insights. Our autonomous robots and multi-modal data collection systems are transforming how retailers manage inventory and make data-driven decisions. Simbe is looking for an Enterprise Solutions Engineer to enable customers to get the very best from innovative Tally solutions within our customers\u2019 existing retail ecosystems. In this role, you will act as the technical expert and trusted advisor, ensuring seamless integration of Tally into various data platforms (point of sale, inventory management, warehouse systems, workforce management systems, planogram data, etc.), orchestrating data flows, and optimizing user adoption of Simbe\u2019s core applications, mobile app, business intelligence tools, and APIs. The ideal candidate will be equally adept at understanding complex retail operations and technologies, designing data-driven integrations, implementing solutions, and effectively communicating technical concepts to both technical and non-technical stakeholders. You will collaborate closely with both internal teams (Engineering, Product, Deployment, Customer Success, and Sales) and external customer/partner teams to build and deliver robust, scalable solutions. Responsibilities Requirements Gathering & Analysis: Engage with retail clients to understand their store operations, backend systems, and data requirements (inventory, on-hand, POS, planogram, etc.). Assess integration points for Tally data within client\u2019s existing IT architecture, identifying potential dependencies, risks, and opportunities for optimization. Solution Design & Architecture: Define end-to-end integration strategies, including data ingestion, pre and post processing, and publishing to relevant retail systems (e.g., ERP, WMS, workforce management). Craft technical architectures that ensure Tally robot data and insights seamlessly flow into the client\u2019s workflow, from store-level to corporate-level systems. Technical Consultation & Advisory: Serve as the subject matter expert on Simbe\u2019s products and offerings, including APIs, mobile apps, and business intelligence tools, advising clients on best practices, capabilities, and configuration options. Proof of Concept (PoC) & Pilot Engagements: Develop pilot use",
+      "applyUrl": "https://jobicy.com/jobs/169982-enterprise-solutions-engineer-retail-tech",
+      "sourceUrl": "https://jobicy.com/jobs/169982-enterprise-solutions-engineer-retail-tech",
+      "applyLinkLabel": "View on Jobicy",
+      "postedAt": "2026-12-19T11:44:16+00:00",
+      "expiryAt": "2027-01-18T23:59:59+00:00",
+      "source": "Jobicy",
+      "sourceJobId": "169982",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "Remote from India permitted",
+      "indiaEligibilityNote": "The posting explicitly includes India or permits worldwide remote work.",
+      "status": "active",
+      "seniority": "Any"
     },
     {
       "id": "crowdstrike-software-engineer-iii-ai-sdlc-engineer-remote-https-remoteok-com-remote-jobs-remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
@@ -4991,6 +5707,9 @@
       "expiryAt": "",
       "source": "Remote OK",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "restricted",
+      "indiaEligibilityLabel": "Location restricted",
+      "indiaEligibilityNote": "The posting restricts applicants to a specified country or region that does not include India.",
       "status": "active"
     },
     {
@@ -5014,6 +5733,35 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
+      "status": "active"
+    },
+    {
+      "id": "clickhouse-cloud-qa-engineer-https-www-arbeitnow-nl-jobs-companies-clickhouse-cloud-qa-engineer-amsterdam-421894",
+      "company": "Clickhouse",
+      "title": "Cloud QA Engineer",
+      "location": "The Netherlands",
+      "country": "International",
+      "experience": "5+ years",
+      "workMode": "Remote",
+      "skills": [
+        "AWS",
+        "Python",
+        "Kubernetes"
+      ],
+      "description": "Data Plane - Cloud QA Engineer About the team The Data Plane team builds and operates the platform behind ClickHouse Cloud, a managed database service running on AWS, GCP and Azure. Changes to core database features, cloud features and platform migrations must work on every cloud provider and across a wide range of customer workloads. As a Cloud QA Engineer you build the automation that catches problems before our customers do: end-to-end test suites, test infrastructure and AI-driven workflows that find, triage and follow up on regressions with minimal human effort. You will give product teams the frameworks and tooling to test their own work better. If you enjoy building the system that finds problems as much as digging into the problems it finds, this role is for you. What you'll do Own the Data Plane end-to-end test suite and its framework, and automate when and where it runs so regressions surface quickly Turn test results into signals: automate analysis, eliminate flaky tests, and route failures to the team that can fix them Keep our staging environment reliable and production-like, with automated cleanup and alerting that catches regressions early Build the tooling and guidance that lets feature teams test cross-feature interactions (backups, encryption, access control) themselves Partner with the core database team to automatically validate the impact of ClickHouse changes on our cloud platform Design, build and operate AI agents and workflows that run tests, triage failures and investigate issues, taking on more of the running, analysis and follow-up over time About you 5+ years of software development, including test automation or test infrastructure for stateful distributed systems (databases, storage, queues) Software development experience in Go, Python or a similar language Experience with cloud infrastructure (AWS, GCP or Azure) and Kubernetes Experience maintaining large E2E or integration suites in CI Hands-on experience building with LLMs and agents Strong debugging skills: you can trace a failure across unfamiliar layers to root cause Nice to have Experience with ClickHouse as a user, operator or contributor #LI-Remote Perks Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries. Healthcare - Employer contributions towards your healthcare. Equity in the compan",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/clickhouse/cloud-qa-engineer-amsterdam-421894",
+      "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/clickhouse/cloud-qa-engineer-amsterdam-421894",
+      "applyLinkLabel": "View on Arbeitnow",
+      "postedAt": "2026-12-19T03:40:18+00:00",
+      "expiryAt": "",
+      "source": "Arbeitnow",
+      "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -5039,6 +5787,9 @@
       "expiryAt": "2027-01-19T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163157",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Any"
     },
@@ -5063,6 +5814,9 @@
       "expiryAt": "2027-01-19T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "163127",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active",
       "seniority": "Any"
     },
@@ -5088,6 +5842,9 @@
       "expiryAt": "2027-01-19T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "153449",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "Remote from India permitted",
+      "indiaEligibilityNote": "The posting explicitly includes India or permits worldwide remote work.",
       "status": "active",
       "seniority": "Any"
     },
@@ -5112,6 +5869,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -5137,6 +5897,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -5166,6 +5929,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -5189,6 +5955,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -5216,6 +5985,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -5240,6 +6012,9 @@
       "expiryAt": "",
       "source": "Remote OK",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "restricted",
+      "indiaEligibilityLabel": "Location restricted",
+      "indiaEligibilityNote": "The posting restricts applicants to a specified country or region that does not include India.",
       "status": "active"
     },
     {
@@ -5267,6 +6042,9 @@
       "expiryAt": "",
       "source": "Remote OK",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active"
     },
     {
@@ -5291,6 +6069,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -5316,6 +6097,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active"
     },
     {
@@ -5339,6 +6123,9 @@
       "expiryAt": "",
       "source": "Remote OK",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active"
     },
     {
@@ -5366,6 +6153,9 @@
       "expiryAt": "",
       "source": "Arbeitnow",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "International \u2014 work authorization unclear",
+      "indiaEligibilityNote": "The posting does not confirm India eligibility or visa sponsorship.",
       "status": "active"
     },
     {
@@ -5388,7 +6178,36 @@
       "expiryAt": "",
       "source": "Remote OK",
       "sourceJobId": "",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
       "status": "active"
+    },
+    {
+      "id": "kasada-automation-engineer-https-jobicy-com-jobs-169562-automation-engineer-2",
+      "company": "Kasada",
+      "title": "Automation Engineer",
+      "location": "Australia",
+      "country": "International",
+      "experience": "Not specified",
+      "workMode": "Remote",
+      "skills": [
+        "AWS",
+        "Python"
+      ],
+      "description": "About Kasada Join us in stopping bad bots, for good! Kasada protects millions of online users everyday. Founded to stop automated bot attacks, we believe the internet should be a safe place for everyone. Bad bots are highly destructive. They take over accounts, steal content, overload systems and infrastructure and cause billions of dollars in damages every year. Seeking to restore trust in the internet, Kasada stops bots at the very first request including those that have never been seen before. We\u2019ve grown from a few friends working out of a shipping container under the Sydney Harbour Bridge to now operating globally, we\u2019re spread across the world protecting some of the most well-known brands on the face of the earth. We\u2019re an innately curious team that\u2019s not afraid to bring bold ideas to create better ways of solving problems. We\u2019re looking for people who are passionate about solving some of the most difficult and pressing cybersecurity issues, while having fun doing it! What you will be doing; Building and running our internal AI and automation platform on AWS: workflow execution, scheduling and event triggers, data access, observability and deployment pipelines. Building, testing and running AI agents and workflows for our Threat Intelligence, Security Operations and Customer Experience teams, including our threat intelligence collection pipeline and its customer-facing agents. Creating the tools, templates and guardrails that let analysts and operations staff build their own tooling safely. Applying data science where the work calls for it: data preparation, analysis, model evaluation and taking analysts' work into production. Pairing with people across the teams, documenting patterns and moving workflows off individual laptops onto shared infrastructure. Helping shape our standards for security, data handling, permissions and cost. What you will be working with; AWS: compute, storage, messaging, IAM and event-driven services, managed with infrastructure as code. Large language models and agent frameworks. Python and its data tooling. Front-end development for internal tools. Threat and bot-detection data from Kasada's platform. Threat intelligence analysts, security operations engineers, customer-facing engineers and data scientists. What you\u2019ll bring; Professional software engineering experience with production systems on AWS (compute, storage, messa",
+      "applyUrl": "https://jobicy.com/jobs/169562-automation-engineer-2",
+      "sourceUrl": "https://jobicy.com/jobs/169562-automation-engineer-2",
+      "applyLinkLabel": "View on Jobicy",
+      "postedAt": "2026-12-17T11:00:37+00:00",
+      "expiryAt": "2027-01-16T23:59:59+00:00",
+      "source": "Jobicy",
+      "sourceJobId": "169562",
+      "indiaEligibilityStatus": "unknown",
+      "indiaEligibilityLabel": "Remote \u2014 India eligibility unclear",
+      "indiaEligibilityNote": "The role is remote, but the allowed work countries are not stated. Do not assume it can be performed from India.",
+      "status": "active",
+      "seniority": "Senior"
     },
     {
       "id": "palmstreet-senior-backend-software-engineer-asia-https-jobicy-com-jobs-153195-senior-backend-software-engineer-asia",
@@ -5415,6 +6234,9 @@
       "expiryAt": "2027-01-17T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "153195",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "Remote from India permitted",
+      "indiaEligibilityNote": "The posting explicitly includes India or permits worldwide remote work.",
       "status": "active",
       "seniority": "Senior"
     },
@@ -5439,6 +6261,9 @@
       "expiryAt": "2027-01-16T23:59:59+00:00",
       "source": "Jobicy",
       "sourceJobId": "155385",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "Remote from India permitted",
+      "indiaEligibilityNote": "The posting explicitly includes India or permits worldwide remote work.",
       "status": "active",
       "seniority": "Director"
     },
@@ -5484,6 +6309,30 @@
       "expiryAt": "",
       "source": "Youth4work",
       "sourceJobId": "249287",
+      "status": "active"
+    },
+    {
+      "id": "youth4work-248413",
+      "company": "SingleStore",
+      "title": "Principal Solutions Engineer",
+      "location": "Delhi",
+      "country": "India",
+      "experience": "Not specified",
+      "workMode": "Not specified",
+      "skills": [
+        "Java",
+        "Oracle",
+        "SQL",
+        "Python"
+      ],
+      "description": "",
+      "applyUrl": "https://www.cos.youth4work.com/singlestore/jobs/248413-principal-solutions-engineer-in-delhi",
+      "sourceUrl": "https://www.cos.youth4work.com/singlestore/jobs/248413-principal-solutions-engineer-in-delhi",
+      "applyLinkLabel": "View on Youth4work",
+      "postedAt": "2026-11-09T00:00:00+00:00",
+      "expiryAt": "",
+      "source": "Youth4work",
+      "sourceJobId": "248413",
       "status": "active"
     },
     {
@@ -5576,7 +6425,11 @@
       "displayDate": "Posted 2 days ago \u00b7 checked 23 Dec 2026",
       "verifiedAt": "2026-12-22T18:30:00+00:00",
       "status": "active",
-      "postedAt": ""
+      "postedAt": "",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "India-based role",
+      "indiaEligibilityNote": "The advertised work location is in India; foreign work authorization is not needed.",
+      "availabilityNote": ""
     },
     {
       "id": "linkedin-job-persistent-java-backend-4499953640",
@@ -5605,7 +6458,11 @@
       "displayDate": "Posted 5 days ago \u00b7 checked 23 Dec 2026",
       "verifiedAt": "2026-12-22T18:30:00+00:00",
       "status": "active",
-      "postedAt": ""
+      "postedAt": "",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "India-based role",
+      "indiaEligibilityNote": "The advertised work location is in India; foreign work authorization is not needed.",
+      "availabilityNote": ""
     },
     {
       "id": "linkedin-post-epam-java-spring-boot-activity-7482538577818443777",
@@ -5635,11 +6492,15 @@
       "displayDate": "Posted 4 days ago \u00b7 checked 23 Dec 2026",
       "verifiedAt": "2026-12-22T18:30:00+00:00",
       "status": "active",
-      "postedAt": ""
+      "postedAt": "",
+      "indiaEligibilityStatus": "eligible",
+      "indiaEligibilityLabel": "India-based role",
+      "indiaEligibilityNote": "The advertised work location is in India; foreign work authorization is not needed.",
+      "availabilityNote": ""
     }
   ],
   "sourceSummary": {
-    "jobCount": 228,
+    "jobCount": 243,
     "configuredEmployerBoards": 0,
     "errors": [],
     "maxAgeDays": 60,
@@ -5649,6 +6510,8 @@
       "Jobicy (remote)",
       "Remote OK (remote)",
       "LinkedIn public listings/posts (manually verified; 7-day expiry)",
+      "Manually verified company/ATS/Wellfound postings",
+      "Naukri individual listing links supplied or checked individually",
       "Configured Greenhouse/Lever/Ashby boards"
     ]
   }
