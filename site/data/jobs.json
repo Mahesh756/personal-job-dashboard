@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:25:40.998138+00:00",
+  "generatedAt": "2026-12-22T18:26:36.903527+00:00",
   "jobs": [
     {
       "id": "sphere-senior-forward-deployed-ai-engineer-https-www-arbeitnow-com-jobs-companies-sphere-senior-forward-deployed-ai-engineer-munich-49762",
@@ -2213,29 +2213,6 @@
       "status": "active"
     },
     {
-      "id": "youth4work-250470",
-      "company": "Hevo Data",
-      "title": "Associate SDE",
-      "location": "Bangalore",
-      "country": "India",
-      "experience": "0 - 1 years",
-      "workMode": "Not specified",
-      "skills": [
-        "Java",
-        "REST API",
-        "Python"
-      ],
-      "description": "",
-      "applyUrl": "https://www.cos.youth4work.com/hevo-data/jobs/250470-associate-sde-in-bangalore",
-      "sourceUrl": "https://www.cos.youth4work.com/hevo-data/jobs/250470-associate-sde-in-bangalore",
-      "applyLinkLabel": "View on Youth4work",
-      "postedAt": "2026-12-22T00:00:00+00:00",
-      "expiryAt": "",
-      "source": "Youth4work",
-      "sourceJobId": "250470",
-      "status": "active"
-    },
-    {
       "id": "youth4work-250468",
       "company": "Hevo Data",
       "title": "Platform Engineer IV",
@@ -2280,28 +2257,6 @@
       "status": "active"
     },
     {
-      "id": "youth4work-250466",
-      "company": "MAVEN TECHNOSOFT Pvt Ltd",
-      "title": "Full Stack .NET Developer (Fresher)",
-      "location": "Noida",
-      "country": "India",
-      "experience": "0 - 1 years",
-      "workMode": "Not specified",
-      "skills": [
-        "JavaScript",
-        "SQL"
-      ],
-      "description": "",
-      "applyUrl": "https://www.cos.youth4work.com/maven-technosoft-pvt-ltd/jobs/250466-full-stack-net-developer-fresher-in-noida",
-      "sourceUrl": "https://www.cos.youth4work.com/maven-technosoft-pvt-ltd/jobs/250466-full-stack-net-developer-fresher-in-noida",
-      "applyLinkLabel": "View on Youth4work",
-      "postedAt": "2026-12-22T00:00:00+00:00",
-      "expiryAt": "",
-      "source": "Youth4work",
-      "sourceJobId": "250466",
-      "status": "active"
-    },
-    {
       "id": "youth4work-250465",
       "company": "MAVEN TECHNOSOFT Pvt Ltd",
       "title": "Full Stack .NET Developer (3-4 years)",
@@ -2324,56 +2279,12 @@
       "status": "active"
     },
     {
-      "id": "youth4work-250436",
-      "company": "Input Zero Technologies Pvt Ltd",
-      "title": "SAP Full Stack Developer",
-      "location": "Bangalore",
-      "country": "India",
-      "experience": "7 - 10 years",
-      "workMode": "Not specified",
-      "skills": [
-        "Java",
-        "JavaScript",
-        "SQL"
-      ],
-      "description": "",
-      "applyUrl": "https://www.cos.youth4work.com/input-zero-technologies-pvt-ltd/jobs/250436-sap-full-stack-developer-in-bangalore",
-      "sourceUrl": "https://www.cos.youth4work.com/input-zero-technologies-pvt-ltd/jobs/250436-sap-full-stack-developer-in-bangalore",
-      "applyLinkLabel": "View on Youth4work",
-      "postedAt": "2026-12-22T00:00:00+00:00",
-      "expiryAt": "",
-      "source": "Youth4work",
-      "sourceJobId": "250436",
-      "status": "active"
-    },
-    {
-      "id": "youth4work-250421",
-      "company": "Input Zero Technologies Pvt Ltd",
-      "title": "ServiceNow Technical Architect - HRSD",
-      "location": "Bangalore",
-      "country": "India",
-      "experience": "Not specified",
-      "workMode": "Not specified",
-      "skills": [
-        "JavaScript"
-      ],
-      "description": "",
-      "applyUrl": "https://www.cos.youth4work.com/input-zero-technologies-pvt-ltd/jobs/250421-servicenow-technical-architect---hrsd-in-bangalore",
-      "sourceUrl": "https://www.cos.youth4work.com/input-zero-technologies-pvt-ltd/jobs/250421-servicenow-technical-architect---hrsd-in-bangalore",
-      "applyLinkLabel": "View on Youth4work",
-      "postedAt": "2026-12-22T00:00:00+00:00",
-      "expiryAt": "",
-      "source": "Youth4work",
-      "sourceJobId": "250421",
-      "status": "active"
-    },
-    {
       "id": "youth4work-250351",
       "company": "CODILAR",
       "title": "AEM Forms - Backend Developer (5+Years)",
       "location": "Bangalore",
       "country": "India",
-      "experience": "Not specified",
+      "experience": "5+years",
       "workMode": "Not specified",
       "skills": [
         "Java"
@@ -5664,29 +5575,6 @@
       "status": "active"
     },
     {
-      "id": "youth4work-248792",
-      "company": "Hevo Data",
-      "title": "SDE I",
-      "location": "Bangalore",
-      "country": "India",
-      "experience": "0 - 1 years",
-      "workMode": "Not specified",
-      "skills": [
-        "Java",
-        "REST API",
-        "Python"
-      ],
-      "description": "",
-      "applyUrl": "https://www.cos.youth4work.com/hevo-data/jobs/248792-sde-i-in-bangalore",
-      "sourceUrl": "https://www.cos.youth4work.com/hevo-data/jobs/248792-sde-i-in-bangalore",
-      "applyLinkLabel": "View on Youth4work",
-      "postedAt": "2026-11-09T00:00:00+00:00",
-      "expiryAt": "",
-      "source": "Youth4work",
-      "sourceJobId": "248792",
-      "status": "active"
-    },
-    {
       "id": "youth4work-249090",
       "company": "Mactores",
       "title": "Senior Software Engineer",
@@ -5754,7 +5642,7 @@
     }
   ],
   "sourceSummary": {
-    "jobCount": 234,
+    "jobCount": 229,
     "configuredEmployerBoards": 0,
     "errors": [],
     "maxAgeDays": 60,
